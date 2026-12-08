@@ -1,0 +1,30 @@
+title: 208 卡边（56 触点）
+paper: A3
+file: CardEdge.kicad_sch
+note: |-
+  J1 插入 Music Easel 208 的程序卡槽。56 个触点的定义见 验证/卡边56触点.csv；未用的触点画了不连接标记。
+  27b 是沿用旧网名的参考/使能节点：极性、电位、负载能力及在 Retro 模式下的意义须逐项核实，
+  不得向该脚接外部电源或据旧网名推定其电压（设计与接线.txt）。
+ports:
+  TAP_EG_DUR_CV: input
+  TAP_EG_DECAY_CV: input
+  TAP_LPG_1_CV: input
+  TAP_LPG_2_CV: input
+  TAP_PULSER_PERIOD: input
+  TAP_MO_INDEX: input
+  TAP_MO_FREQ: input
+  TAP_CO_PITCH: input
+  TAP_TIMBRE_CV: input
+  TAP_EG_ATTACK_CV: input
+  TAP_CO_WAVESHAPE_CV: input
+  TAP_PULSER_P_OUT: passive
+  TAP_SEQ_P: input
+  TAP_EG_P: input
+  TAP_ENABLE__13_5V: passive
+  RAIL_P15: {dir: output, side: left}
+  EAS_Q: {dir: passive, side: left}
+parts:
+  J1: {at: [166, 122], pins: {1a: RAIL_P15, 2a: EAS_Q, 9b: TAP_PULSER_PERIOD, 10b: TAP_MO_INDEX, 11b: TAP_MO_FREQ,
+       12b: TAP_SEQ_P, 13b: TAP_CO_PITCH, 17a: TAP_EG_P, 17b: TAP_TIMBRE_CV, 18a: TAP_PULSER_P_OUT,
+       18b: TAP_EG_ATTACK_CV, 19a: TAP_EG_DUR_CV, 21a: TAP_EG_DECAY_CV, 22a: TAP_LPG_1_CV, 24b: TAP_CO_WAVESHAPE_CV,
+       25a: TAP_LPG_2_CV, 27b: TAP_ENABLE__13_5V}}

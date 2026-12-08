@@ -1,0 +1,837 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "schematic-redraw")
+	(symbol "Easel_208_CardEdge_56"
+		(pin_names (offset 1.016))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Easel_208_CardEdge_56"
+			(at 0 -38.1 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "SlewnEdge:Retro56"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(property "Description" "Drawn by schematic-redraw from SlewnEdge:Retro56 pads; check against the connector documentation"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				(hide yes)
+			)
+		)
+		(symbol "Easel_208_CardEdge_56_0_1"
+			(rectangle
+				(start -17.78 38.1)
+				(end 17.78 -35.56)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "Easel_208_CardEdge_56_1_1"
+			(pin passive line
+				(at -20.32 35.56 0)
+				(length 2.54)
+				(name "+15V"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 33.02 0)
+				(length 2.54)
+				(name "0V-Q"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 30.48 0)
+				(length 2.54)
+				(name "MO_RANGE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 27.94 0)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 25.4 0)
+				(length 2.54)
+				(name "PRE_FROM_PROG"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "5a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 22.86 0)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "6a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 20.32 0)
+				(length 2.54)
+				(name "SEQ_DRIVE_1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "7a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 17.78 0)
+				(length 2.54)
+				(name "SEQ_DRIVE_3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "8a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 15.24 0)
+				(length 2.54)
+				(name "SEQ_DRIVE_4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "9a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 12.7 0)
+				(length 2.54)
+				(name "SEQ_DRIVE_5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "10a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 10.16 0)
+				(length 2.54)
+				(name "SEQ_N"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "11a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 7.62 0)
+				(length 2.54)
+				(name "SEQ_P_SUM"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "12a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 5.08 0)
+				(length 2.54)
+				(name "SEQ_CV_SUM"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "13a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 2.54 0)
+				(length 2.54)
+				(name "RANDOM_P"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "14a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 0 0)
+				(length 2.54)
+				(name "SEQ_CV_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "15a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -2.54 0)
+				(length 2.54)
+				(name "RANDOM_2_CV_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "16a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -5.08 0)
+				(length 2.54)
+				(name "EG_P"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "17a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -7.62 0)
+				(length 2.54)
+				(name "PULSER_P_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "18a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -10.16 0)
+				(length 2.54)
+				(name "EG_DUR_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "19a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -12.7 0)
+				(length 2.54)
+				(name "PULSER_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "20a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -15.24 0)
+				(length 2.54)
+				(name "EG_DECAY_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "21a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -17.78 0)
+				(length 2.54)
+				(name "LPG_1_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "22a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -20.32 0)
+				(length 2.54)
+				(name "MO_WAVESHAPE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "23a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -22.86 0)
+				(length 2.54)
+				(name "CO_MO_KEY"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "24a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -25.4 0)
+				(length 2.54)
+				(name "LPG_2_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "25a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -27.94 0)
+				(length 2.54)
+				(name "PRE_TO_PROG"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "26a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -30.48 0)
+				(length 2.54)
+				(name "LPG_2_MODE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "27a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -20.32 -33.02 0)
+				(length 2.54)
+				(name "INV_FROM_PROG"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "28a"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 35.56 180)
+				(length 2.54)
+				(name "-15V"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 33.02 180)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 30.48 180)
+				(length 2.54)
+				(name "+5V"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 27.94 180)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 25.4 180)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "5b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 22.86 180)
+				(length 2.54)
+				(name "RESERVED"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "6b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 20.32 180)
+				(length 2.54)
+				(name "SEQ_DRIVE_2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "7b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 17.78 180)
+				(length 2.54)
+				(name "RANDOM_1_CV_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "8b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 15.24 180)
+				(length 2.54)
+				(name "PULSER_PERIOD"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "9b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 12.7 180)
+				(length 2.54)
+				(name "MO_INDEX"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "10b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 10.16 180)
+				(length 2.54)
+				(name "MO_FREQ"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "11b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 7.62 180)
+				(length 2.54)
+				(name "SEQ_P"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "12b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 5.08 180)
+				(length 2.54)
+				(name "CO_PITCH"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "13b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 2.54 180)
+				(length 2.54)
+				(name "KEY_P_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "14b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 0 180)
+				(length 2.54)
+				(name "KEY_CV_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "15b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -2.54 180)
+				(length 2.54)
+				(name "PULSER_P"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "16b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -5.08 180)
+				(length 2.54)
+				(name "TIMBRE_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "17b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -7.62 180)
+				(length 2.54)
+				(name "EG_ATTACK_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "18b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -10.16 180)
+				(length 2.54)
+				(name "KEY_PRESSURE_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "19b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -12.7 180)
+				(length 2.54)
+				(name "EG_CV_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "20b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -15.24 180)
+				(length 2.54)
+				(name "SEQ_P_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "21b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -17.78 180)
+				(length 2.54)
+				(name "MOD_MODE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "22b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -20.32 180)
+				(length 2.54)
+				(name "INV_TO_PROG"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "23b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -22.86 180)
+				(length 2.54)
+				(name "CO_WAVESHAPE_CV"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "24b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -25.4 180)
+				(length 2.54)
+				(name "CO_WAVESHAPE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "25b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -27.94 180)
+				(length 2.54)
+				(name "LPG_1_MODE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "26b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -30.48 180)
+				(length 2.54)
+				(name "ENABLE_+13.5V"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "27b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 20.32 -33.02 180)
+				(length 2.54)
+				(name "LPG_2_ROUTING"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "28b"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)

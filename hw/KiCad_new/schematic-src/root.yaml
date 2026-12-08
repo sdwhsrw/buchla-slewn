@@ -1,0 +1,17 @@
+title: Buchla Slewn T2.10 — 总览
+paper: A3
+note: |-
+  用于 Buchla Music Easel Retro 的单张控制卡。Radxa ZERO 3W 负责面板交互和双路音频采集，Raspberry Pi Pico
+  负责向 208 连续写入控制量。面板有八个可按编码器、八个白光按键和一块彩屏（README.md）。
+  首件：按 BOM 留空 15 个断点，J1200 保持开路，J2 只接稳压 5 V。接琴前先读 设计与接线.txt 与 制板与首件说明.txt。
+  信号从左到右：主控 → 写回（通道、脉冲路由、许可）→ 卡边 → 琴；下排是 Radxa 一侧的面板与音频。
+sheets:
+  - {name: 主控 Pico 与电源, module: power_mcu.yaml, at: [30, 40], size: [56, 42]}
+  - {name: 写回通道 ×11, module: write_channels.yaml, at: [150, 40], size: [56, 24]}
+  - {name: 脉冲路由, module: write_routes.yaml, at: [150, 72], size: [56, 10]}
+  - {name: 写回许可与切断, module: write_permit.yaml, at: [150, 92], size: [56, 10]}
+  - {name: 208 卡边, module: card_edge.yaml, at: [264, 40], size: [44, 36]}
+  - {name: Radxa、屏幕与串口, module: radxa.yaml, at: [30, 140], size: [56, 16]}
+  - {name: 面板输入, module: panel_input.yaml, at: [150, 140], size: [56, 20]}
+  - {name: 按键与按键灯, module: key_lighting.yaml, at: [264, 140], size: [44, 20]}
+  - {name: 双路音频采集, module: audio.yaml, at: [30, 190], size: [56, 8], note: "独立的 USB 声卡：J902 用 C-to-C 线接 Radxa 的 USB-C 2 HOST"}

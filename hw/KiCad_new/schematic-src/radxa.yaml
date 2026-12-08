@@ -1,0 +1,45 @@
+title: Radxa ZERO 3W、屏幕与串口
+paper: A3
+file: Radxa.kicad_sch
+note: |-
+  Radxa ZERO 3W 在板下（四根 9 mm 绝缘柱），经 J7 提供 UI_3V3 与 UI_LED_5V，驱动 SPI 彩屏 J6、
+  面板扫描、按键灯 I2C，并经两只施密特缓冲与 Pico 串口通信（两边供电独立，缓冲器各用接收端的电源）〔推断〕。
+show_names: all
+ports:
+  PICO_UART_TX: {dir: input, side: right, at: [20, 60]}
+  PICO_UART_RX: {dir: output, side: left, at: [20, 108]}
+  SCAN_LOAD_N: {dir: output, side: right}
+  SCAN_CLK: {dir: output, side: right}
+  SCAN_QH: {dir: input, side: right}
+  LED_I2C_SCL: {dir: output, side: right}
+  LED_I2C_SDA: {dir: output, side: right}
+parts:
+  R735: {at: [34, 50], pins: [D3V3, PICO_UART_TX]}
+  U75: {at: [60, 60], pins: {2: PICO_UART_TX, 3: GND, 4: RADXA_UART_RX, 5: UI_3V3}}
+  C705: {at: [72, 46], pins: [UI_3V3, GND]}
+  U76: {at: [60, 108], mirror: y, pins: {2: RADXA_UART_TX, 3: GND, 4: PICO_UART_RX, 5: D3V3}}
+  C706: {at: [44, 86], pins: [D3V3, GND]}
+  R736: {at: [90, 90], pins: [UI_3V3, RADXA_UART_TX]}
+  J7: {at: [150, 110], mirror: y, pins: {1: UI_3V3, 2: UI_LED_5V, 6: GND, 7: LCD_BL_EN, 9: GND, 11: LCD_DC, 13: LCD_RST_N,
+       14: GND, 15: SCAN_LOAD_N, 16: RADXA_UART_RX, 17: UI_3V3, 18: RADXA_UART_TX, 19: LCD_MOSI, 20: GND,
+       23: LCD_CLK, 24: LCD_CS_N, 25: GND, 29: LED_I2C_SCL, 30: GND, 31: LED_I2C_SDA, 34: GND, 35: SCAN_CLK,
+       36: SCAN_QH, 39: GND}}
+  C707: {at: [124, 60], pins: [UI_3V3, GND]}
+  C708: {at: [132, 60], pins: [UI_3V3, GND]}
+  R737: {at: [200, 70], pins: [UI_3V3, LCD_CS_N]}
+  J6: {at: [240, 110], pins: [GND, UI_3V3, LCD_CLK, LCD_MOSI, LCD_RST_N, LCD_DC, LCD_CS_N, LCD_BL_EN]}
+flags:
+  - {net: UI_3V3, at: [270, 40]}
+  - {net: UI_LED_5V, at: [270, 56]}
+frames:
+  - title: Pico ↔ Radxa 串口缓冲
+    from: [12, 30]
+    to: [104, 132]
+    note: 74LVC1G17 施密特缓冲，各由接收端供电
+  - title: Radxa 40 针（板下对插）
+    from: [110, 30]
+    to: [190, 200]
+  - title: 3.5 寸 SPI 彩屏 HS35B01A
+    from: [196, 30]
+    to: [300, 200]
+    note: 屏的 SCL/SDA 即 SPI 时钟 / 数据

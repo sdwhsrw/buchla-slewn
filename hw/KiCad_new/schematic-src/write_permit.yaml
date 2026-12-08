@@ -1,0 +1,72 @@
+title: 写回许可与硬件切断
+paper: A3
+file: WritePermit.kicad_sch
+note: |-
+  执行光源电源 WR_LED_V 只有在三件事同时成立时才接通：琴在线（+15 V 存在）、J1200 人工许可短接、
+  Pico 心跳不断；任一条件撤销即锁存切断，只有 ARM 的新上升沿才能重新授权。失联、无心跳或撤销许可均进入释放路径。
+  首件 J1200 保持开路（设计与接线.txt）。
+wired: [WR_LED_V]
+show_names: all
+ports:
+  WR_HEART: {dir: input, at: [124, 64]}
+  WR_ARM: {dir: input, at: [230, 57]}
+  WR_HOST_OK: {dir: output, side: right, at: [104, 54]}
+  WR_LATCH: {dir: output, side: left, at: [230, 100]}
+  RAIL_P15: {dir: input, side: right, at: [20, 50]}
+  EAS_Q: {dir: passive, side: right, at: [20, 60]}
+parts:
+  # 琴电源存在检测
+  R2200: {at: [34, 50], rot: 90, pins: [RAIL_P15, E_SENS_MID]}
+  R2201: {at: [48, 50], rot: 90, pins: [E_SENS_MID, E_SENS_A]}
+  U2110: {at: [72, 52], pins: {1: E_SENS_A, 2: EAS_Q, 3: WR_HOST_OK, 4: D3V3}}
+  R2202: {at: [90, 64], pins: [WR_HOST_OK, GND]}
+  # 人工许可
+  J1200: {at: [44, 130], mirror: y, pins: [WR_HOST_OK, WR_PERMIT]}
+  R2203: {at: [64, 140], pins: [WR_PERMIT, GND]}
+  # 心跳看门狗
+  R2204: {at: [140, 74], pins: [WR_HEART, GND]}
+  R2206: {at: [148, 40], pins: [D3V3, WR_RT]}
+  C2200: {at: [154, 58], rot: 180, pins: [WR_RT, WR_CT]}
+  U2111A: {at: [176, 60], pins: {1: GND, 2: WR_HEART, 3: D3V3, 5: WR_WDOG, 6: WR_CT, 7: WR_RT}}
+  U2111B: {at: [204, 60], pins: {4: GND, 8: D3V3}}
+  C2201: {at: [212, 60], pins: [D3V3, GND]}
+  # 许可与门
+  U2112: {at: [176, 140], pins: {1: WR_PERMIT, 2: WR_WDOG, 3: GND, 4: WR_CLEAR_N, 5: D3V3}}
+  C2202: {at: [196, 140], pins: [D3V3, GND]}
+  # 故障锁存
+  R2205: {at: [244, 70], pins: [WR_ARM, GND]}
+  U2113: {at: [270, 60], pins: {1: WR_ARM, 2: D3V3, 4: GND, 5: WR_LATCH, 6: WR_CLEAR_N, 7: D3V3, 8: D3V3}}
+  C2203: {at: [296, 56], pins: [D3V3, GND]}
+  # 执行光源电源开关
+  R2207: {at: [270, 124], pins: [WR_PG, D3V3], rot: 180}
+  Q2202: {at: [290, 130], mirror: x, pins: {1: WR_PG, 2: D3V3, 3: WR_LED_V}}
+  Q2201: {at: [290, 156], pins: {1: WR_ARM, 2: WR_SW_STACK, 3: WR_PG}}
+  Q2200: {at: [290, 176], pins: {1: WR_LATCH, 2: GND, 3: WR_SW_STACK}}
+  R2208: {at: [306, 150], pins: [WR_LED_V, GND]}
+flags:
+  - {net: WR_LED_V, at: [306, 132]}
+frames:
+  - title: 琴电源存在检测
+    from: [14, 30]
+    to: [110, 86]
+    note: 琴的 +15 V 经两只 6.8k 点亮 LTV-357T，WR_HOST_OK 才为高；R2200 首板确认前开路
+  - title: 人工许可 J1200
+    from: [14, 96]
+    to: [110, 160]
+    note: 短接帽把 WR_HOST_OK 接到 WR_PERMIT；拔帽由 R2203 硬清零
+  - title: 心跳看门狗
+    from: [116, 30]
+    to: [224, 96]
+    note: 可重触发单稳 74LVC1G123（330k / 1µF）；心跳停则 WR_WDOG 落低〔推断〕
+  - title: 许可与门
+    from: [116, 106]
+    to: [224, 166]
+    note: WR_CLEAR_N = 许可 且 看门狗正常
+  - title: 故障锁存
+    from: [228, 30]
+    to: [324, 96]
+    note: CLEAR_N 落低即清零；只有 ARM 新上升沿能重新置位（74LVC1G74）
+  - title: 执行光源电源开关
+    from: [228, 106]
+    to: [324, 196]
+    note: 锁存与 ARM 都为高时，Q2200/Q2201 拉低 Q2202 栅极，接通 WR_LED_V；断开时 R2208 放电

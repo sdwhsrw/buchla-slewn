@@ -1,0 +1,125 @@
+title: 写回通道总览（11 路）
+paper: A3
+file: WriteChannels.kicad_sch
+note: |-
+  11 路独立单向渐变写回：Pico PWM → 滤波 → TLV9064 + IL300 电流伺服 → 反向阻断与限流 → 琴的卡边触点。
+  每一路是同一张“写回通道”图（下一页），这里只标出每路的 Pico 引脚和琴上的目的端。
+  输出依据手动基线叠加，不提供 208 推子的绝对位置；首件全部断点留空（设计与接线.txt）。
+ports:
+  WR_PWM0: {dir: input, at: [60, 42]}
+  WR_PWM1: {dir: input, at: [60, 56]}
+  WR_PWM2: {dir: input, at: [60, 70]}
+  WR_PWM3: {dir: input, at: [60, 84]}
+  WR_PWM4: {dir: input, at: [60, 98]}
+  WR_PWM5: {dir: input, at: [60, 112]}
+  WR_PWM6: {dir: input, at: [60, 126]}
+  WR_PWM7: {dir: input, at: [60, 140]}
+  WR_PWM8: {dir: input, at: [60, 154]}
+  WR_PWM9: {dir: input, at: [60, 168]}
+  WR_PWM10: {dir: input, at: [60, 182]}
+  TAP_EG_DUR_CV: {dir: output, at: [186, 42], side: right}
+  TAP_EG_DECAY_CV: {dir: output, at: [186, 56], side: right}
+  TAP_LPG_1_CV: {dir: output, at: [186, 70], side: right}
+  TAP_LPG_2_CV: {dir: output, at: [186, 84], side: right}
+  TAP_PULSER_PERIOD: {dir: output, at: [186, 98], side: right}
+  TAP_MO_INDEX: {dir: output, at: [186, 112], side: right}
+  TAP_MO_FREQ: {dir: output, at: [186, 126], side: right}
+  TAP_CO_PITCH: {dir: output, at: [186, 140], side: right}
+  TAP_TIMBRE_CV: {dir: output, at: [186, 154], side: right}
+  TAP_EG_ATTACK_CV: {dir: output, at: [186, 168], side: right}
+  TAP_CO_WAVESHAPE_CV: {dir: output, at: [186, 182], side: right}
+parts:
+  U2100E: {at: [250, 60], pins: {V+: D3V3, V-: GND}}
+  U2101E: {at: [270, 60], pins: {V+: D3V3, V-: GND}}
+  U2102E: {at: [290, 60], pins: {V+: D3V3, V-: GND}}
+  C2150: {at: [258, 60], pins: [D3V3, GND]}
+  C2151: {at: [278, 60], pins: [D3V3, GND]}
+  C2152: {at: [298, 60], pins: [D3V3, GND]}
+  U2102D: {at: [270, 110], pins: {"+": GND, "-": U_SPARE_FB, "14": U_SPARE_FB}}
+frames:
+  - title: TLV9064 供电与去耦
+    from: [236, 30]
+    to: [312, 80]
+    note: 三颗四运放共用 D3V3；每颗一只 100n 紧邻供电脚
+  - title: 闲置运放
+    from: [236, 88]
+    to: [312, 130]
+    note: U2102D 接成跟随器，输入接地〔推断〕
+sheets:
+  - name: "写回 0 · 19a 包络 Sustain 时长"
+    module: write_channel.yaml
+    at: [80, 40]
+    size: [80, 4]
+    ports: {PWM: WR_PWM0, TARGET: TAP_EG_DUR_CV}
+    note: "GP6 → 19a"
+    refs: {Rin: R2000, Rfb: R2001, Rled: R2002, Rlim1: R2003, Rlim2: R2004, Clp: C2000, Cfb: C2001, Dblk: D2000, Uiso: U2000, Uamp: U2100A}
+  - name: "写回 1 · 21a 包络衰减"
+    module: write_channel.yaml
+    at: [80, 54]
+    size: [80, 4]
+    ports: {PWM: WR_PWM1, TARGET: TAP_EG_DECAY_CV}
+    note: "GP7 → 21a"
+    refs: {Rin: R2010, Rfb: R2011, Rled: R2012, Rlim1: R2013, Rlim2: R2014, Clp: C2010, Cfb: C2011, Dblk: D2001, Uiso: U2001, Uamp: U2100B}
+  - name: "写回 2 · 22a LPG1 电平"
+    module: write_channel.yaml
+    at: [80, 68]
+    size: [80, 4]
+    ports: {PWM: WR_PWM2, TARGET: TAP_LPG_1_CV}
+    note: "GP8 → 22a"
+    refs: {Rin: R2020, Rfb: R2021, Rled: R2022, Rlim1: R2023, Rlim2: R2024, Clp: C2020, Cfb: C2021, Dblk: D2002, Uiso: U2002, Uamp: U2100C}
+  - name: "写回 3 · 25a LPG2 电平"
+    module: write_channel.yaml
+    at: [80, 82]
+    size: [80, 4]
+    ports: {PWM: WR_PWM3, TARGET: TAP_LPG_2_CV}
+    note: "GP9 → 25a"
+    refs: {Rin: R2030, Rfb: R2031, Rled: R2032, Rlim1: R2033, Rlim2: R2034, Clp: C2030, Cfb: C2031, Dblk: D2003, Uiso: U2003, Uamp: U2100D}
+  - name: "写回 4 · 9b Pulser 周期"
+    module: write_channel.yaml
+    at: [80, 96]
+    size: [80, 4]
+    ports: {PWM: WR_PWM4, TARGET: TAP_PULSER_PERIOD}
+    note: "GP10 → 9b"
+    refs: {Rin: R2040, Rfb: R2041, Rled: R2042, Rlim1: R2043, Rlim2: R2044, Clp: C2040, Cfb: C2041, Dblk: D2004, Uiso: U2004, Uamp: U2101A}
+  - name: "写回 5 · 10b 调制量"
+    module: write_channel.yaml
+    at: [80, 110]
+    size: [80, 4]
+    ports: {PWM: WR_PWM5, TARGET: TAP_MO_INDEX}
+    note: "GP11 → 10b"
+    refs: {Rin: R2050, Rfb: R2051, Rled: R2052, Rlim1: R2053, Rlim2: R2054, Clp: C2050, Cfb: C2051, Dblk: D2005, Uiso: U2005, Uamp: U2101B}
+  - name: "写回 6 · 11b 调制振荡器频率"
+    module: write_channel.yaml
+    at: [80, 124]
+    size: [80, 4]
+    ports: {PWM: WR_PWM6, TARGET: TAP_MO_FREQ}
+    note: "GP12 → 11b"
+    refs: {Rin: R2060, Rfb: R2061, Rled: R2062, Rlim1: R2063, Rlim2: R2064, Clp: C2060, Cfb: C2061, Dblk: D2006, Uiso: U2006, Uamp: U2101C}
+  - name: "写回 7 · 13b 复合振荡器音高"
+    module: write_channel.yaml
+    at: [80, 138]
+    size: [80, 4]
+    ports: {PWM: WR_PWM7, TARGET: TAP_CO_PITCH}
+    note: "GP13 → 13b"
+    refs: {Rin: R2070, Rfb: R2071, Rled: R2072, Rlim1: R2073, Rlim2: R2074, Clp: C2070, Cfb: C2071, Dblk: D2007, Uiso: U2007, Uamp: U2101D}
+  - name: "写回 8 · 17b 音色"
+    module: write_channel.yaml
+    at: [80, 152]
+    size: [80, 4]
+    ports: {PWM: WR_PWM8, TARGET: TAP_TIMBRE_CV}
+    note: "GP14 → 17b"
+    refs: {Rin: R2080, Rfb: R2081, Rled: R2082, Rlim1: R2083, Rlim2: R2084, Clp: C2080, Cfb: C2081, Dblk: D2008, Uiso: U2008, Uamp: U2102A}
+  - name: "写回 9 · 18b 包络起音"
+    module: write_channel.yaml
+    at: [80, 166]
+    size: [80, 4]
+    ports: {PWM: WR_PWM9, TARGET: TAP_EG_ATTACK_CV}
+    note: "GP15 → 18b"
+    refs: {Rin: R2090, Rfb: R2091, Rled: R2092, Rlim1: R2093, Rlim2: R2094, Clp: C2090, Cfb: C2091, Dblk: D2009, Uiso: U2009, Uamp: U2102B}
+  - name: "写回 10 · 24b 复合波形混合"
+    module: write_channel.yaml
+    at: [80, 180]
+    size: [80, 4]
+    ports: {PWM: WR_PWM10, TARGET: TAP_CO_WAVESHAPE_CV}
+    note: "GP18 → 24b"
+    refs: {Rin: R2100, Rfb: R2101, Rled: R2102, Rlim1: R2103, Rlim2: R2104, Clp: C2100, Cfb: C2101, Dblk: D2010, Uiso: U2010, Uamp: U2102C}

@@ -1,0 +1,9 @@
+(sym_lib_table
+ (version 7)
+  (lib (name "Slewn")(type "KiCad")(uri "${KIPRJMOD}/Slewn.kicad_sym")(options "")(descr "Test fixture symbols"))
+  (lib (name "EaselUI")(type "KiCad")(uri "${KIPRJMOD}/EaselUI.kicad_sym")(options "")(descr "Slewn Easel controls"))
+  (lib (name "Audio27")(type "KiCad")(uri "${KIPRJMOD}/Audio27.kicad_sym")(options "")(descr ""))
+  (lib (name "Write27")(type "KiCad")(uri "${KIPRJMOD}/Write27.kicad_sym")(options "")(descr ""))
+  (lib (name "EaselCapture_custom")(type "KiCad")(uri "${KIPRJMOD}/EaselCapture_custom.kicad_sym")(options "")(descr ""))
+  (lib (name "EaselCapture_lcsc")(type "KiCad")(uri "${KIPRJMOD}/EaselCapture_lcsc.kicad_sym")(options "")(descr ""))
+)

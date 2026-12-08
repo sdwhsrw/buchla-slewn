@@ -1,0 +1,7 @@
+(version 1)
+
+
+(rule "card_finger_launch 0.15 mm copper" (constraint clearance (min 0.15mm)) (condition "A.intersectsArea('card_finger_launch') && B.intersectsArea('card_finger_launch')"))
+
+
+(rule "GCT USB4105 footprint internal locating peg to ground contact" (condition "A.memberOfFootprint('J902') && B.memberOfFootprint('J902')") (constraint hole_clearance (min 0.19mm)))

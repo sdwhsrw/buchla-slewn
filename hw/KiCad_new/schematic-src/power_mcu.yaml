@@ -1,0 +1,45 @@
+title: 主控 Pico 与电源
+paper: A3
+file: PowerMCU.kicad_sch
+note: |-
+  J2 只接稳压 +5 V（1 脚 +5 V，2 脚 GND），不是 12 V 或 15 V 输入。SS14 防反接后给 Pico 的 VSYS；
+  Pico 板载稳压输出的 3V3 即 D3V3，供写回电路。Pico 以两条 1×20 排母可拔插（设计与接线.txt）。
+wired: [RAW5, PICO_IN]
+show_names: all
+ports:
+  WR_PWM0: {dir: output}
+  WR_PWM1: {dir: output}
+  WR_PWM2: {dir: output}
+  WR_PWM3: {dir: output}
+  WR_PWM4: {dir: output}
+  WR_PWM5: {dir: output}
+  WR_PWM6: {dir: output}
+  WR_PWM7: {dir: output}
+  WR_PWM8: {dir: output}
+  WR_PWM9: {dir: output}
+  WR_PWM10: {dir: output}
+  WR_SEQ: {dir: output}
+  WR_CLOCK: {dir: output}
+  WR_EGCLK: {dir: output}
+  WR_HEART: {dir: output}
+  WR_ARM: {dir: output}
+  WR_HOST_OK: {dir: input, side: right}
+  WR_LATCH: {dir: input, side: right}
+  PICO_UART_TX: {dir: output}
+  PICO_UART_RX: {dir: input, side: right}
+parts:
+  J2: {at: [40, 60], mirror: y, pins: [RAW5, GND]}
+  D1: {at: [60, 60], rot: 180, pins: {1: PICO_IN, 2: RAW5}}
+  C1: {at: [50, 70], pins: [RAW5, GND]}
+  C2: {at: [124, 70], pins: [D3V3, GND]}
+  A1: {at: [180, 110], pins: {3: GND, 8: GND, 9: WR_PWM0, 10: WR_PWM1, 11: WR_PWM2, 12: WR_PWM3, 13: GND, 14: WR_PWM4,
+       15: WR_PWM5, 16: WR_PWM6, 17: WR_PWM7, 18: GND, 19: WR_PWM8, 20: WR_PWM9, 21: PICO_UART_TX,
+       22: PICO_UART_RX, 23: GND, 24: WR_PWM10, 25: WR_SEQ, 26: WR_HEART, 27: WR_ARM, 28: GND, 29: WR_CLOCK,
+       31: WR_EGCLK, 32: WR_HOST_OK, 33: GND, 34: WR_LATCH, 36: D3V3, 38: GND, 39: PICO_IN}}
+frames:
+  - title: 5 V 输入与防反接
+    from: [22, 36]
+    to: [100, 84]
+flags:
+  - {net: RAW5, at: [40, 190]}
+  - {net: PICO_IN, at: [60, 190]}

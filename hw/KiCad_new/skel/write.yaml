@@ -1,0 +1,150 @@
+title: Write
+paper: A3
+file: Write.kicad_sch
+parts:
+  C2000: {at: [26, 36], pins: {1: W0_LP, 2: GND}}
+  C2001: {at: [46, 36], pins: {1: W0_OUT, 2: W0_SUM}}
+  C2010: {at: [66, 36], pins: {1: W1_LP, 2: GND}}
+  C2011: {at: [86, 36], pins: {1: W1_OUT, 2: W1_SUM}}
+  C2020: {at: [106, 36], pins: {1: W2_LP, 2: GND}}
+  C2021: {at: [126, 36], pins: {1: W2_OUT, 2: W2_SUM}}
+  C2030: {at: [146, 36], pins: {1: W3_LP, 2: GND}}
+  C2031: {at: [166, 36], pins: {1: W3_OUT, 2: W3_SUM}}
+  C2040: {at: [186, 36], pins: {1: W4_LP, 2: GND}}
+  C2041: {at: [206, 36], pins: {1: W4_OUT, 2: W4_SUM}}
+  C2050: {at: [226, 36], pins: {1: W5_LP, 2: GND}}
+  C2051: {at: [246, 36], pins: {1: W5_OUT, 2: W5_SUM}}
+  C2060: {at: [266, 36], pins: {1: W6_LP, 2: GND}}
+  C2061: {at: [286, 36], pins: {1: W6_OUT, 2: W6_SUM}}
+  C2070: {at: [26, 54], pins: {1: W7_LP, 2: GND}}
+  C2071: {at: [46, 54], pins: {1: W7_OUT, 2: W7_SUM}}
+  C2080: {at: [66, 54], pins: {1: W8_LP, 2: GND}}
+  C2081: {at: [86, 54], pins: {1: W8_OUT, 2: W8_SUM}}
+  C2090: {at: [106, 54], pins: {1: W9_LP, 2: GND}}
+  C2091: {at: [126, 54], pins: {1: W9_OUT, 2: W9_SUM}}
+  C2100: {at: [146, 54], pins: {1: W10_LP, 2: GND}}
+  C2101: {at: [166, 54], pins: {1: W10_OUT, 2: W10_SUM}}
+  C2150: {at: [186, 54], pins: {1: D3V3, 2: GND}}
+  C2151: {at: [206, 54], pins: {1: D3V3, 2: GND}}
+  C2152: {at: [226, 54], pins: {1: D3V3, 2: GND}}
+  C2200: {at: [246, 54], pins: {1: WR_RT, 2: WR_CT}}
+  C2201: {at: [266, 54], pins: {1: D3V3, 2: GND}}
+  C2202: {at: [286, 54], pins: {1: D3V3, 2: GND}}
+  C2203: {at: [26, 70], pins: {1: D3V3, 2: GND}}
+  D2000: {at: [54, 72], pins: {1: W0_PD2A, 2: W0_BLOCK}}
+  D2001: {at: [90, 72], pins: {1: W1_PD2A, 2: W1_BLOCK}}
+  D2002: {at: [126, 72], pins: {1: W2_PD2A, 2: W2_BLOCK}}
+  D2003: {at: [162, 72], pins: {1: W3_PD2A, 2: W3_BLOCK}}
+  D2004: {at: [198, 72], pins: {1: W4_PD2A, 2: W4_BLOCK}}
+  D2005: {at: [234, 72], pins: {1: W5_PD2A, 2: W5_BLOCK}}
+  D2006: {at: [270, 72], pins: {1: W6_PD2A, 2: W6_BLOCK}}
+  D2007: {at: [34, 92], pins: {1: W7_PD2A, 2: W7_BLOCK}}
+  D2008: {at: [70, 92], pins: {1: W8_PD2A, 2: W8_BLOCK}}
+  D2009: {at: [106, 92], pins: {1: W9_PD2A, 2: W9_BLOCK}}
+  D2010: {at: [142, 92], pins: {1: W10_PD2A, 2: W10_BLOCK}}
+  J1200: {at: [178, 92], pins: {1: WR_HOST_OK, 2: WR_PERMIT}}
+  K2200: {at: [214, 92], pins: {1: WK0_LED, 2: GND, 3: WR_REFBUS, 4: TAP_ENABLE__13_5V}}
+  K2201: {at: [250, 92], pins: {1: WK1_LED, 2: WK1_SINK, 3: WK1_C, 4: TAP_PULSER_P_OUT}}
+  K2202: {at: [34, 112], pins: {1: WK2_LED, 2: WK2_SINK, 3: WK2_C, 4: WR_REFBUS}}
+  K2203: {at: [70, 112], pins: {1: WK3_LED, 2: WK3_SINK, 3: WK3_C, 4: WR_REFBUS}}
+  Q2200: {at: [106, 112], pins: {1: WR_LATCH, 2: GND, 3: WR_SW_STACK}}
+  Q2201: {at: [142, 112], pins: {1: WR_ARM, 2: WR_SW_STACK, 3: WR_PG}}
+  Q2202: {at: [178, 112], pins: {1: WR_PG, 2: D3V3, 3: WR_LED_V}}
+  Q2211: {at: [214, 112], pins: {1: WR_SEQ, 2: GND, 3: WK1_SINK}}
+  Q2212: {at: [250, 112], pins: {1: WR_CLOCK, 2: GND, 3: WK2_SINK}}
+  Q2213: {at: [34, 132], pins: {1: WR_EGCLK, 2: GND, 3: WK3_SINK}}
+  R2000: {at: [64, 130], pins: {1: WR_PWM0, 2: W0_LP}}
+  R2001: {at: [88, 130], pins: {1: W0_LP, 2: W0_SUM}}
+  R2002: {at: [112, 130], pins: {1: WR_LED_V, 2: W0_LEDA}}
+  R2003: {at: [136, 130], pins: {1: W0_BLOCK, 2: W0_LIMIT}}
+  R2004: {at: [160, 130], pins: {1: W0_LIMIT, 2: TAP_EG_DUR_CV}}
+  R2010: {at: [184, 130], pins: {1: WR_PWM1, 2: W1_LP}}
+  R2011: {at: [208, 130], pins: {1: W1_LP, 2: W1_SUM}}
+  R2012: {at: [232, 130], pins: {1: WR_LED_V, 2: W1_LEDA}}
+  R2013: {at: [256, 130], pins: {1: W1_BLOCK, 2: W1_LIMIT}}
+  R2014: {at: [280, 130], pins: {1: W1_LIMIT, 2: TAP_EG_DECAY_CV}}
+  R2020: {at: [28, 150], pins: {1: WR_PWM2, 2: W2_LP}}
+  R2021: {at: [52, 150], pins: {1: W2_LP, 2: W2_SUM}}
+  R2022: {at: [76, 150], pins: {1: WR_LED_V, 2: W2_LEDA}}
+  R2023: {at: [100, 150], pins: {1: W2_BLOCK, 2: W2_LIMIT}}
+  R2024: {at: [124, 150], pins: {1: W2_LIMIT, 2: TAP_LPG_1_CV}}
+  R2030: {at: [148, 150], pins: {1: WR_PWM3, 2: W3_LP}}
+  R2031: {at: [172, 150], pins: {1: W3_LP, 2: W3_SUM}}
+  R2032: {at: [196, 150], pins: {1: WR_LED_V, 2: W3_LEDA}}
+  R2033: {at: [220, 150], pins: {1: W3_BLOCK, 2: W3_LIMIT}}
+  R2034: {at: [244, 150], pins: {1: W3_LIMIT, 2: TAP_LPG_2_CV}}
+  R2040: {at: [268, 150], pins: {1: WR_PWM4, 2: W4_LP}}
+  R2041: {at: [28, 168], pins: {1: W4_LP, 2: W4_SUM}}
+  R2042: {at: [52, 168], pins: {1: WR_LED_V, 2: W4_LEDA}}
+  R2043: {at: [76, 168], pins: {1: W4_BLOCK, 2: W4_LIMIT}}
+  R2044: {at: [100, 168], pins: {1: W4_LIMIT, 2: TAP_PULSER_PERIOD}}
+  R2050: {at: [124, 168], pins: {1: WR_PWM5, 2: W5_LP}}
+  R2051: {at: [148, 168], pins: {1: W5_LP, 2: W5_SUM}}
+  R2052: {at: [172, 168], pins: {1: WR_LED_V, 2: W5_LEDA}}
+  R2053: {at: [196, 168], pins: {1: W5_BLOCK, 2: W5_LIMIT}}
+  R2054: {at: [220, 168], pins: {1: W5_LIMIT, 2: TAP_MO_INDEX}}
+  R2060: {at: [244, 168], pins: {1: WR_PWM6, 2: W6_LP}}
+  R2061: {at: [268, 168], pins: {1: W6_LP, 2: W6_SUM}}
+  R2062: {at: [28, 184], pins: {1: WR_LED_V, 2: W6_LEDA}}
+  R2063: {at: [52, 184], pins: {1: W6_BLOCK, 2: W6_LIMIT}}
+  R2064: {at: [76, 184], pins: {1: W6_LIMIT, 2: TAP_MO_FREQ}}
+  R2070: {at: [100, 184], pins: {1: WR_PWM7, 2: W7_LP}}
+  R2071: {at: [124, 184], pins: {1: W7_LP, 2: W7_SUM}}
+  R2072: {at: [148, 184], pins: {1: WR_LED_V, 2: W7_LEDA}}
+  R2073: {at: [172, 184], pins: {1: W7_BLOCK, 2: W7_LIMIT}}
+  R2074: {at: [196, 184], pins: {1: W7_LIMIT, 2: TAP_CO_PITCH}}
+  R2080: {at: [220, 184], pins: {1: WR_PWM8, 2: W8_LP}}
+  R2081: {at: [244, 184], pins: {1: W8_LP, 2: W8_SUM}}
+  R2082: {at: [268, 184], pins: {1: WR_LED_V, 2: W8_LEDA}}
+  R2083: {at: [28, 202], pins: {1: W8_BLOCK, 2: W8_LIMIT}}
+  R2084: {at: [52, 202], pins: {1: W8_LIMIT, 2: TAP_TIMBRE_CV}}
+  R2090: {at: [76, 202], pins: {1: WR_PWM9, 2: W9_LP}}
+  R2091: {at: [100, 202], pins: {1: W9_LP, 2: W9_SUM}}
+  R2092: {at: [124, 202], pins: {1: WR_LED_V, 2: W9_LEDA}}
+  R2093: {at: [148, 202], pins: {1: W9_BLOCK, 2: W9_LIMIT}}
+  R2094: {at: [172, 202], pins: {1: W9_LIMIT, 2: TAP_EG_ATTACK_CV}}
+  R2100: {at: [196, 202], pins: {1: WR_PWM10, 2: W10_LP}}
+  R2101: {at: [220, 202], pins: {1: W10_LP, 2: W10_SUM}}
+  R2102: {at: [244, 202], pins: {1: WR_LED_V, 2: W10_LEDA}}
+  R2103: {at: [268, 202], pins: {1: W10_BLOCK, 2: W10_LIMIT}}
+  R2104: {at: [28, 218], pins: {1: W10_LIMIT, 2: TAP_CO_WAVESHAPE_CV}}
+  R2200: {at: [52, 218], pins: {1: RAIL_P15, 2: E_SENS_MID}}
+  R2201: {at: [76, 218], pins: {1: E_SENS_MID, 2: E_SENS_A}}
+  R2202: {at: [100, 218], pins: {1: WR_HOST_OK, 2: GND}}
+  R2203: {at: [124, 218], pins: {1: WR_PERMIT, 2: GND}}
+  R2204: {at: [148, 218], pins: {1: WR_HEART, 2: GND}}
+  R2205: {at: [172, 218], pins: {1: WR_ARM, 2: GND}}
+  R2206: {at: [196, 218], pins: {1: D3V3, 2: WR_RT}}
+  R2207: {at: [220, 218], pins: {1: WR_PG, 2: D3V3}}
+  R2208: {at: [244, 218], pins: {1: WR_LED_V, 2: GND}}
+  R2230: {at: [268, 218], pins: {1: WR_LED_V, 2: WK0_LED}}
+  R2231: {at: [28, 236], pins: {1: WR_LED_V, 2: WK1_LED}}
+  R2232: {at: [52, 236], pins: {1: WR_LED_V, 2: WK2_LED}}
+  R2233: {at: [76, 236], pins: {1: WR_LED_V, 2: WK3_LED}}
+  R2241: {at: [100, 236], pins: {1: WR_SEQ, 2: GND}}
+  R2242: {at: [124, 236], pins: {1: WR_CLOCK, 2: GND}}
+  R2243: {at: [148, 236], pins: {1: WR_EGCLK, 2: GND}}
+  R2251: {at: [172, 236], pins: {1: WK1_C, 2: WK1_M}}
+  R2252: {at: [196, 236], pins: {1: WK2_C, 2: WK2_M}}
+  R2253: {at: [220, 236], pins: {1: WK3_C, 2: WK3_M}}
+  R2261: {at: [244, 236], pins: {1: WK1_M, 2: TAP_SEQ_P}}
+  R2262: {at: [268, 236], pins: {1: WK2_M, 2: TAP_SEQ_P}}
+  R2263: {at: [28, 252], pins: {1: WK3_M, 2: TAP_EG_P}}
+  U2000: {at: [58, 254], pins: {1: W0_OUT, 2: W0_LEDA, 3: W0_SUM, 4: GND, 5: W0_PD2A, 6: WR_REFBUS}}
+  U2001: {at: [94, 254], pins: {1: W1_OUT, 2: W1_LEDA, 3: W1_SUM, 4: GND, 5: W1_PD2A, 6: WR_REFBUS}}
+  U2002: {at: [130, 254], pins: {1: W2_OUT, 2: W2_LEDA, 3: W2_SUM, 4: GND, 5: W2_PD2A, 6: WR_REFBUS}}
+  U2003: {at: [166, 254], pins: {1: W3_OUT, 2: W3_LEDA, 3: W3_SUM, 4: GND, 5: W3_PD2A, 6: WR_REFBUS}}
+  U2004: {at: [202, 254], pins: {1: W4_OUT, 2: W4_LEDA, 3: W4_SUM, 4: GND, 5: W4_PD2A, 6: WR_REFBUS}}
+  U2005: {at: [238, 254], pins: {1: W5_OUT, 2: W5_LEDA, 3: W5_SUM, 4: GND, 5: W5_PD2A, 6: WR_REFBUS}}
+  U2006: {at: [274, 254], pins: {1: W6_OUT, 2: W6_LEDA, 3: W6_SUM, 4: GND, 5: W6_PD2A, 6: WR_REFBUS}}
+  U2007: {at: [34, 278], pins: {1: W7_OUT, 2: W7_LEDA, 3: W7_SUM, 4: GND, 5: W7_PD2A, 6: WR_REFBUS}}
+  U2008: {at: [70, 278], pins: {1: W8_OUT, 2: W8_LEDA, 3: W8_SUM, 4: GND, 5: W8_PD2A, 6: WR_REFBUS}}
+  U2009: {at: [106, 278], pins: {1: W9_OUT, 2: W9_LEDA, 3: W9_SUM, 4: GND, 5: W9_PD2A, 6: WR_REFBUS}}
+  U2010: {at: [142, 278], pins: {1: W10_OUT, 2: W10_LEDA, 3: W10_SUM, 4: GND, 5: W10_PD2A, 6: WR_REFBUS}}
+  U2100: {at: [178, 278], pins: {1: W0_OUT, 2: W0_SUM, 3: GND, 4: D3V3, 5: GND, 6: W1_SUM, 7: W1_OUT, 8: W2_OUT, 9: W2_SUM, 10: GND, 11: GND, 12: GND, 13: W3_SUM, 14: W3_OUT}}
+  U2101: {at: [214, 278], pins: {1: W4_OUT, 2: W4_SUM, 3: GND, 4: D3V3, 5: GND, 6: W5_SUM, 7: W5_OUT, 8: W6_OUT, 9: W6_SUM, 10: GND, 11: GND, 12: GND, 13: W7_SUM, 14: W7_OUT}}
+  U2102: {at: [250, 278], pins: {1: W8_OUT, 2: W8_SUM, 3: GND, 4: D3V3, 5: GND, 6: W9_SUM, 7: W9_OUT, 8: W10_OUT, 9: W10_SUM, 10: GND, 11: GND, 12: GND, 13: U_SPARE_FB, 14: U_SPARE_FB}}
+  U2110: {at: [34, 308], pins: {1: E_SENS_A, 2: EAS_Q, 3: WR_HOST_OK, 4: D3V3}}
+  U2111: {at: [70, 308], pins: {1: GND, 2: WR_HEART, 3: D3V3, 4: GND, 5: WR_WDOG, 6: WR_CT, 7: WR_RT, 8: D3V3}}
+  U2112: {at: [106, 308], pins: {1: WR_PERMIT, 2: WR_WDOG, 3: GND, 4: WR_CLEAR_N, 5: D3V3}}
+  U2113: {at: [142, 308], pins: {1: WR_ARM, 2: D3V3, 4: GND, 5: WR_LATCH, 6: WR_CLEAR_N, 7: D3V3, 8: D3V3}}

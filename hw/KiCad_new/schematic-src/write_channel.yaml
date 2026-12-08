@@ -1,0 +1,41 @@
+# One write-back channel. Drawn once, used 11 times by write_channels.yaml; the sheet entries
+# there give each copy its own references.
+title: 写回通道（共 11 路，同一张图）
+paper: A4
+file: WriteChannel.kicad_sch
+show_names: all
+ports:
+  PWM: {dir: input, at: [16, 60]}
+  TARGET: {dir: output, at: [168, 66], side: right}
+parts:
+  Rin:  {at: [30, 60], rot: 90, pins: [PWM, LP]}
+  Clp:  {at: [40, 66], pins: [LP, GND]}
+  Rfb:  {at: [50, 60], rot: 90, pins: [LP, SUM]}
+  Uamp: {at: [74, 58], pins: {"3": GND, "2": SUM, "1": OUT}}
+  Cfb:  {at: [74, 46], rot: 270, pins: [OUT, SUM]}
+  Rled: {at: [92, 44], pins: [WR_LED_V, LEDA]}
+  Uiso: {at: [110, 62], pins: {1: OUT, 2: LEDA, 3: SUM, 4: GND, 5: PD2A, 6: WR_REFBUS}}
+  Dblk: {at: [128, 66], pins: {1: PD2A, 2: BLOCK}}
+  Rlim1: {at: [142, 66], rot: 90, pins: [BLOCK, LIMIT]}
+  Rlim2: {at: [156, 66], rot: 90, pins: [LIMIT, TARGET]}
+frames:
+  - title: PWM 低通
+    from: [20, 30]
+    to: [56, 84]
+    note: |-
+      Pico PWM 经 10k / 1µF 低通
+      变成直流设定值（τ ≈ 10 ms）〔推断〕
+  - title: 光学电流伺服
+    from: [58, 30]
+    to: [120, 84]
+    note: |-
+      运放调 IL300 LED 电流，使伺服光电二极管 PD1
+      的电流等于设定电流（LP / 330k）；输出管 PD2
+      与 PD1 成比例，与本板地隔离〔推断〕
+  - title: 单向输出与限流
+    from: [122, 30]
+    to: [172, 84]
+    note: |-
+      BAV199 反向阻断，620k 两重串联限流。
+      R?4（620k）为首件断点，按 BOM 留空，
+      逐台标定后才焊（设计与接线.txt）

@@ -1,0 +1,14 @@
+{
+ "Audio.kicad_sch": "3885331adaeb3a650c7c07d530d32a9b303e25a00d70a8c526470795def5482a",
+ "CardEdge.kicad_sch": "3080b6e1ae134a1de0e25981b7c8a84fb110ec9760e7f0d53fd38f472e38ce27",
+ "EaselCapture.kicad_sch": "59869a39b0e6bba7e0b19d8f337523f918471b497b91e4de8cfd805212d30551",
+ "KeyLighting.kicad_sch": "1fcea9bdedfa9d79e64ca4eebf279c4b0c4e2e6ec0d0f281b8ae6d5f2626bee9",
+ "PanelInput.kicad_sch": "efcb38024637c378216d8db1b8c33f94a06371fe04da1f081058afc4dc2bbf0d",
+ "PowerMCU.kicad_sch": "ef475d009f177e4e14fda1086704a5f1ca403829f4271781482ac4aadc15dbe6",
+ "Radxa.kicad_sch": "26a4c331aaec7129a6168da9c29a3d755a0a28ce8ae8a329f3bb9133570ee377",
+ "ScanCell.kicad_sch": "d7667ad7b44433021f31409071e1a1944dfde8a43ded86ec396431369f9b289b",
+ "WriteChannel.kicad_sch": "4d324edf3939d3b27d381162778be3dc5a9ab8197e7b20a476bf635ace7fb80a",
+ "WriteChannels.kicad_sch": "73ca18fee4ecf9dc09bc1618fc95211dbf8fe836ca7806d3d13729069fa3633c",
+ "WritePermit.kicad_sch": "44d85455d1feaf5dbd5215ec963697f4676fa7dc064f54a4aaad8f8850e2fe9c",
+ "WriteRoutes.kicad_sch": "b0a2bd033aed5e726d580ccb049aa5bf021d1b41220d1609c1905d76620b8099"
+}

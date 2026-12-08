@@ -1,0 +1,22 @@
+title: EaselCapture
+paper: A3
+parts:
+  A1: {at: [40, 38], pins: {3: GND, 8: GND, 9: WR_PWM0, 10: WR_PWM1, 11: WR_PWM2, 12: WR_PWM3, 13: GND, 14: WR_PWM4, 15: WR_PWM5, 16: WR_PWM6, 17: WR_PWM7, 18: GND, 19: WR_PWM8, 20: WR_PWM9, 21: PICO_UART_TX, 22: PICO_UART_RX, 23: GND, 24: WR_PWM10, 25: WR_SEQ, 26: WR_HEART, 27: WR_ARM, 28: GND, 29: WR_CLOCK, 31: WR_EGCLK, 32: WR_HOST_OK, 33: GND, 34: WR_LATCH, 36: D3V3, 38: GND, 39: PICO_IN}}
+  C1: {at: [74, 36], pins: {1: RAW5, 2: GND}}
+  C2: {at: [94, 36], pins: {1: D3V3, 2: GND}}
+  D1: {at: [116, 38], pins: {1: PICO_IN, 2: RAW5}}
+  J1: {at: [150, 38], pins: {"1a": RAIL_P15, "2a": EAS_Q, "9b": TAP_PULSER_PERIOD, "10b": TAP_MO_INDEX, "11b": TAP_MO_FREQ, "12b": TAP_SEQ_P, "13b": TAP_CO_PITCH, "17a": TAP_EG_P, "17b": TAP_TIMBRE_CV, "18a": TAP_PULSER_P_OUT, "18b": TAP_EG_ATTACK_CV, "19a": TAP_EG_DUR_CV, "21a": TAP_EG_DECAY_CV, "22a": TAP_LPG_1_CV, "24b": TAP_CO_WAVESHAPE_CV, "25a": TAP_LPG_2_CV, "27b": TAP_ENABLE__13_5V}}
+  J2: {at: [198, 38], pins: {1: RAW5, 2: GND}}
+sheets:
+- name: Audio
+  module: audio.yaml
+  at: [280, 20]
+- name: Controls
+  module: controls.yaml
+  at: [280, 32]
+- name: Key lighting
+  module: key_lighting.yaml
+  at: [280, 44]
+- name: Write
+  module: write.yaml
+  at: [280, 56]

@@ -1,0 +1,43 @@
+title: 脉冲路由（PhotoMOS）
+paper: A3
+file: WriteRoutes.kicad_sch
+note: |-
+  四只 AQY221N2S 固态继电器，LED 都由受保护的 WR_LED_V 供电，所以未授权时全部断开。
+  每条脉冲支路串两只 196k 限流，第二只兼作逐路授权断点（Description 字段）。
+show_names: all
+ports:
+  WR_SEQ: {dir: input, at: [16, 106]}
+  WR_CLOCK: {dir: input, at: [16, 154]}
+  WR_EGCLK: {dir: input, at: [16, 202]}
+  TAP_PULSER_P_OUT: {dir: passive, side: right, at: [170, 86]}
+  TAP_SEQ_P: {dir: output, side: right, at: [170, 98]}
+  TAP_EG_P: {dir: output, side: right, at: [170, 194]}
+  TAP_ENABLE__13_5V: {dir: passive, side: right, at: [170, 38]}
+parts:
+  R2230: {at: [70, 30], pins: [WR_LED_V, WK0_LED]}
+  K2200: {at: [96, 44], pins: {1: WK0_LED, 2: GND, 3: WR_REFBUS, 4: TAP_ENABLE__13_5V}}
+  R2231: {at: [70, 78], pins: [WR_LED_V, WK1_LED]}
+  K2201: {at: [96, 92], pins: {1: WK1_LED, 2: WK1_SINK, 3: WK1_C, 4: TAP_PULSER_P_OUT}}
+  R2241: {at: [36, 114], pins: [WR_SEQ, GND]}
+  Q2211: {at: [58, 106], pins: {1: WR_SEQ, 2: GND, 3: WK1_SINK}}
+  R2251: {at: [124, 98], rot: 90, pins: [WK1_C, WK1_M]}
+  R2261: {at: [140, 98], rot: 90, pins: [WK1_M, TAP_SEQ_P]}
+  R2232: {at: [70, 126], pins: [WR_LED_V, WK2_LED]}
+  K2202: {at: [96, 140], pins: {1: WK2_LED, 2: WK2_SINK, 3: WK2_C, 4: WR_REFBUS}}
+  R2242: {at: [36, 162], pins: [WR_CLOCK, GND]}
+  Q2212: {at: [58, 154], pins: {1: WR_CLOCK, 2: GND, 3: WK2_SINK}}
+  R2252: {at: [124, 146], rot: 90, pins: [WK2_C, WK2_M]}
+  R2262: {at: [140, 146], rot: 90, pins: [WK2_M, TAP_SEQ_P]}
+  R2233: {at: [70, 174], pins: [WR_LED_V, WK3_LED]}
+  K2203: {at: [96, 188], pins: {1: WK3_LED, 2: WK3_SINK, 3: WK3_C, 4: WR_REFBUS}}
+  R2243: {at: [36, 210], pins: [WR_EGCLK, GND]}
+  Q2213: {at: [58, 202], pins: {1: WR_EGCLK, 2: GND, 3: WK3_SINK}}
+  R2253: {at: [124, 194], rot: 90, pins: [WK3_C, WK3_M]}
+  R2263: {at: [140, 194], rot: 90, pins: [WK3_M, TAP_EG_P]}
+flags:
+  - {net: WR_REFBUS, at: [240, 48]}
+frames:
+  - {title: "参考总开关", from: [10, 22], to: [200, 70], note: "ARM 后由 WR_LED_V 点亮，把参考总线 WR_REFBUS 接到 27b〔推断〕"}
+  - {title: "琴 Pulser 到序列", from: [10, 70], to: [200, 118], note: "18a→12b：琴自身脉冲器通往序列的候选路径（设计与接线.txt）"}
+  - {title: "本机时钟到序列", from: [10, 118], to: [200, 166], note: "本地脉冲申请 12b 序列"}
+  - {title: "本机时钟到包络", from: [10, 166], to: [200, 214], note: "本地脉冲申请 17a 包络"}

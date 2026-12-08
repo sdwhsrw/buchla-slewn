@@ -1,0 +1,47 @@
+title: 面板输入：8 个编码器、8 个按键
+paper: A3
+file: PanelInput.kicad_sch
+note: |-
+  四个扫描单元串成 32 位移位链，由 Radxa 用 SCAN_LOAD_N / SCAN_CLK 读入、SCAN_QH 读出。
+  按键开关本体画在“按键灯”页，这里只接它们的检测线。
+labels: [SCAN_LINK1, SCAN_LINK2, SCAN_LINK3]
+ports:
+  SCAN_LOAD_N: {dir: input, at: [30, 40]}
+  SCAN_CLK: {dir: input, at: [30, 44]}
+  SCAN_QH: {dir: output, side: left, at: [30, 52]}
+  K1_SW: {dir: input, side: right}
+  K2_SW: {dir: input, side: right}
+  K3_SW: {dir: input, side: right}
+  K4_SW: {dir: input, side: right}
+  K5_SW: {dir: input, side: right}
+  K6_SW: {dir: input, side: right}
+  K7_SW: {dir: input, side: right}
+  K8_SW: {dir: input, side: right}
+parts:
+  R733: {at: [56, 30], pins: [UI_3V3, SCAN_LOAD_N]}
+  R734: {at: [66, 58], rot: 180, pins: [GND, SCAN_CLK]}
+sheets:
+  - name: "扫描 1 · 编码器 1/2、按键 1/2"
+    module: scan_cell.yaml
+    at: [140, 34]
+    size: [60, 12]
+    ports: {SER_IN: GND, LOAD: SCAN_LOAD_N, CLK: SCAN_CLK, KEY_A: K1_SW, KEY_B: K2_SW, SER_OUT: SCAN_LINK1}
+    refs: {E1: ENC1, E2: ENC2, RA1: R701, RB1: R702, RS1: R703, RK1: R704, RA2: R705, RB2: R706, RS2: R707, RK2: R708, U: U71, C: C701}
+  - name: "扫描 2 · 编码器 3/4、按键 3/4"
+    module: scan_cell.yaml
+    at: [140, 80]
+    size: [60, 12]
+    ports: {SER_IN: SCAN_LINK1, LOAD: SCAN_LOAD_N, CLK: SCAN_CLK, KEY_A: K3_SW, KEY_B: K4_SW, SER_OUT: SCAN_LINK2}
+    refs: {E1: ENC3, E2: ENC4, RA1: R709, RB1: R710, RS1: R711, RK1: R712, RA2: R713, RB2: R714, RS2: R715, RK2: R716, U: U72, C: C702}
+  - name: "扫描 3 · 编码器 5/6、按键 5/6"
+    module: scan_cell.yaml
+    at: [140, 126]
+    size: [60, 12]
+    ports: {SER_IN: SCAN_LINK2, LOAD: SCAN_LOAD_N, CLK: SCAN_CLK, KEY_A: K5_SW, KEY_B: K6_SW, SER_OUT: SCAN_LINK3}
+    refs: {E1: ENC5, E2: ENC6, RA1: R717, RB1: R718, RS1: R719, RK1: R720, RA2: R721, RB2: R722, RS2: R723, RK2: R724, U: U73, C: C703}
+  - name: "扫描 4 · 编码器 7/8、按键 7/8"
+    module: scan_cell.yaml
+    at: [140, 172]
+    size: [60, 12]
+    ports: {SER_IN: SCAN_LINK3, LOAD: SCAN_LOAD_N, CLK: SCAN_CLK, KEY_A: K7_SW, KEY_B: K8_SW, SER_OUT: SCAN_QH}
+    refs: {E1: ENC7, E2: ENC8, RA1: R725, RB1: R726, RS1: R727, RK1: R728, RA2: R729, RB2: R730, RS2: R731, RK2: R732, U: U74, C: C704}

@@ -1,0 +1,50 @@
+title: 按键与按键灯
+paper: A3
+file: KeyLighting.kicad_sch
+note: |-
+  8 个首韩白光按键。开关接地，检测线 Kn_SW 送去面板扫描；灯由 TCA6408A 低电平灌电流点亮，
+  470R 接 UI_LED_5V 限流。TCA6408A 挂在 Radxa 的 I2C5 上（ADDR 接地）。
+ports:
+  K1_SW: {dir: output, side: left}
+  K2_SW: {dir: output, side: left}
+  K3_SW: {dir: output, side: left}
+  K4_SW: {dir: output, side: left}
+  K5_SW: {dir: output, side: left}
+  K6_SW: {dir: output, side: left}
+  K7_SW: {dir: output, side: left}
+  K8_SW: {dir: output, side: left}
+  LED_I2C_SCL: {dir: input, at: [30, 114]}
+  LED_I2C_SDA: {dir: input, at: [30, 116]}
+parts:
+  U77: {at: [100, 120], pins: {14: LED_I2C_SCL, 15: LED_I2C_SDA, 3: LED_RESET_N, 2: GND, 1: UI_3V3, 16: UI_LED_5V,
+        8: GND, 4: KEY_LED_K1, 5: KEY_LED_K2, 6: KEY_LED_K3, 7: KEY_LED_K4, 9: KEY_LED_K5, 10: KEY_LED_K6,
+        11: KEY_LED_K7, 12: KEY_LED_K8}}
+  R749: {at: [56, 100], pins: [UI_3V3, LED_I2C_SCL]}
+  R750: {at: [64, 100], pins: [UI_3V3, LED_I2C_SDA]}
+  R751: {at: [72, 100], pins: [UI_3V3, LED_RESET_N]}
+  C775: {at: [124, 96], pins: [UI_LED_5V, GND]}
+  C776: {at: [132, 96], pins: [UI_3V3, GND]}
+  SW1: {at: [190, 34], mirror: y, pins: {1: K1_SW, 2: K1_SW, 3: GND, 4: GND, 5: KEY_LED_K1, 6: KEY_LED_A1}}
+  R741: {at: [214, 40], rot: 270, pins: [UI_LED_5V, KEY_LED_A1]}
+  SW2: {at: [190, 58], mirror: y, pins: {1: K2_SW, 2: K2_SW, 3: GND, 4: GND, 5: KEY_LED_K2, 6: KEY_LED_A2}}
+  R742: {at: [214, 64], rot: 270, pins: [UI_LED_5V, KEY_LED_A2]}
+  SW3: {at: [190, 82], mirror: y, pins: {1: K3_SW, 2: K3_SW, 3: GND, 4: GND, 5: KEY_LED_K3, 6: KEY_LED_A3}}
+  R743: {at: [214, 88], rot: 270, pins: [UI_LED_5V, KEY_LED_A3]}
+  SW4: {at: [190, 106], mirror: y, pins: {1: K4_SW, 2: K4_SW, 3: GND, 4: GND, 5: KEY_LED_K4, 6: KEY_LED_A4}}
+  R744: {at: [214, 112], rot: 270, pins: [UI_LED_5V, KEY_LED_A4]}
+  SW5: {at: [190, 130], mirror: y, pins: {1: K5_SW, 2: K5_SW, 3: GND, 4: GND, 5: KEY_LED_K5, 6: KEY_LED_A5}}
+  R745: {at: [214, 136], rot: 270, pins: [UI_LED_5V, KEY_LED_A5]}
+  SW6: {at: [190, 154], mirror: y, pins: {1: K6_SW, 2: K6_SW, 3: GND, 4: GND, 5: KEY_LED_K6, 6: KEY_LED_A6}}
+  R746: {at: [214, 160], rot: 270, pins: [UI_LED_5V, KEY_LED_A6]}
+  SW7: {at: [190, 178], mirror: y, pins: {1: K7_SW, 2: K7_SW, 3: GND, 4: GND, 5: KEY_LED_K7, 6: KEY_LED_A7}}
+  R747: {at: [214, 184], rot: 270, pins: [UI_LED_5V, KEY_LED_A7]}
+  SW8: {at: [190, 202], mirror: y, pins: {1: K8_SW, 2: K8_SW, 3: GND, 4: GND, 5: KEY_LED_K8, 6: KEY_LED_A8}}
+  R748: {at: [214, 208], rot: 270, pins: [UI_LED_5V, KEY_LED_A8]}
+frames:
+  - title: 灯驱动 TCA6408A
+    from: [20, 84]
+    to: [146, 150]
+    note: P0–P7 低电平点亮对应按键灯
+  - title: 按键（开关 + 白光 LED）
+    from: [160, 22]
+    to: [236, 222]

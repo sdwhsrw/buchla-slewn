@@ -1,0 +1,4877 @@
+{
+"nets": [
+[
+"A1:10",
+"R2010:1"
+],
+[
+"A1:11",
+"R2020:1"
+],
+[
+"A1:12",
+"R2030:1"
+],
+[
+"A1:13",
+"A1:18",
+"A1:23",
+"A1:28",
+"A1:3",
+"A1:33",
+"A1:38",
+"A1:8",
+"C1:2",
+"C2000:2",
+"C2010:2",
+"C2020:2",
+"C2030:2",
+"C2040:2",
+"C2050:2",
+"C2060:2",
+"C2070:2",
+"C2080:2",
+"C2090:2",
+"C2100:2",
+"C2150:2",
+"C2151:2",
+"C2152:2",
+"C2201:2",
+"C2202:2",
+"C2203:2",
+"C2:2",
+"C701:2",
+"C702:2",
+"C703:2",
+"C704:2",
+"C705:2",
+"C706:2",
+"C707:2",
+"C708:2",
+"C775:2",
+"C776:2",
+"C930:2",
+"C931:2",
+"C932:2",
+"C933:2",
+"C934:2",
+"C935:2",
+"C936:2",
+"C937:2",
+"C938:2",
+"C939:2",
+"C940:2",
+"C943:2",
+"D930:2",
+"ENC1:C",
+"ENC1:MP",
+"ENC1:S2",
+"ENC2:C",
+"ENC2:MP",
+"ENC2:S2",
+"ENC3:C",
+"ENC3:MP",
+"ENC3:S2",
+"ENC4:C",
+"ENC4:MP",
+"ENC4:S2",
+"ENC5:C",
+"ENC5:MP",
+"ENC5:S2",
+"ENC6:C",
+"ENC6:MP",
+"ENC6:S2",
+"ENC7:C",
+"ENC7:MP",
+"ENC7:S2",
+"ENC8:C",
+"ENC8:MP",
+"ENC8:S2",
+"J2:2",
+"J6:1",
+"J7:14",
+"J7:20",
+"J7:25",
+"J7:30",
+"J7:34",
+"J7:39",
+"J7:6",
+"J7:9",
+"J901:1",
+"J902:A1",
+"J902:A12",
+"J902:B1",
+"J902:B12",
+"J902:SH",
+"J903:1",
+"K2200:2",
+"Q2200:2",
+"Q2211:2",
+"Q2212:2",
+"Q2213:2",
+"R2202:2",
+"R2203:2",
+"R2204:2",
+"R2205:2",
+"R2208:2",
+"R2241:2",
+"R2242:2",
+"R2243:2",
+"R734:1",
+"R936:2",
+"R938:2",
+"R939:2",
+"R940:2",
+"SW1:3",
+"SW1:4",
+"SW2:3",
+"SW2:4",
+"SW3:3",
+"SW3:4",
+"SW4:3",
+"SW4:4",
+"SW5:3",
+"SW5:4",
+"SW6:3",
+"SW6:4",
+"SW7:3",
+"SW7:4",
+"SW8:3",
+"SW8:4",
+"U2000:4",
+"U2001:4",
+"U2002:4",
+"U2003:4",
+"U2004:4",
+"U2005:4",
+"U2006:4",
+"U2007:4",
+"U2008:4",
+"U2009:4",
+"U2010:4",
+"U2100:10",
+"U2100:11",
+"U2100:12",
+"U2100:3",
+"U2100:5",
+"U2101:10",
+"U2101:11",
+"U2101:12",
+"U2101:3",
+"U2101:5",
+"U2102:10",
+"U2102:11",
+"U2102:12",
+"U2102:3",
+"U2102:5",
+"U2111:1",
+"U2111:4",
+"U2112:3",
+"U2113:4",
+"U71:10",
+"U71:15",
+"U71:8",
+"U72:15",
+"U72:8",
+"U73:15",
+"U73:8",
+"U74:15",
+"U74:8",
+"U75:3",
+"U76:3",
+"U77:2",
+"U77:8",
+"U930:11",
+"U930:18",
+"U930:22",
+"U930:24",
+"U930:26",
+"U930:4",
+"U930:5",
+"U930:6",
+"U930:7",
+"U931:10",
+"U931:11",
+"U931:4",
+"U931:5",
+"U931:6",
+"U931:7",
+"U931:8",
+"U931:9",
+"Y930:2",
+"Y930:4"
+],
+[
+"A1:14",
+"R2040:1"
+],
+[
+"A1:15",
+"R2050:1"
+],
+[
+"A1:16",
+"R2060:1"
+],
+[
+"A1:17",
+"R2070:1"
+],
+[
+"A1:19",
+"R2080:1"
+],
+[
+"A1:20",
+"R2090:1"
+],
+[
+"A1:21",
+"R735:2",
+"U75:2"
+],
+[
+"A1:22",
+"U76:4"
+],
+[
+"A1:24",
+"R2100:1"
+],
+[
+"A1:25",
+"Q2211:1",
+"R2241:1"
+],
+[
+"A1:26",
+"R2204:1",
+"U2111:2"
+],
+[
+"A1:27",
+"Q2201:1",
+"R2205:1",
+"U2113:1"
+],
+[
+"A1:29",
+"Q2212:1",
+"R2242:1"
+],
+[
+"A1:31",
+"Q2213:1",
+"R2243:1"
+],
+[
+"A1:32",
+"J1200:1",
+"R2202:1",
+"U2110:3"
+],
+[
+"A1:34",
+"Q2200:1",
+"U2113:5"
+],
+[
+"A1:36",
+"C2150:1",
+"C2151:1",
+"C2152:1",
+"C2201:1",
+"C2202:1",
+"C2203:1",
+"C2:1",
+"C706:1",
+"Q2202:2",
+"R2206:1",
+"R2207:2",
+"R735:1",
+"U2100:4",
+"U2101:4",
+"U2102:4",
+"U2110:4",
+"U2111:3",
+"U2111:8",
+"U2112:5",
+"U2113:2",
+"U2113:7",
+"U2113:8",
+"U76:5"
+],
+[
+"A1:39",
+"D1:1"
+],
+[
+"A1:9",
+"R2000:1"
+],
+[
+"C1:1",
+"D1:2",
+"J2:1"
+],
+[
+"C2000:1",
+"R2000:2",
+"R2001:1"
+],
+[
+"C2001:1",
+"U2000:1",
+"U2100:1"
+],
+[
+"C2001:2",
+"R2001:2",
+"U2000:3",
+"U2100:2"
+],
+[
+"C2010:1",
+"R2010:2",
+"R2011:1"
+],
+[
+"C2011:1",
+"U2001:1",
+"U2100:7"
+],
+[
+"C2011:2",
+"R2011:2",
+"U2001:3",
+"U2100:6"
+],
+[
+"C2020:1",
+"R2020:2",
+"R2021:1"
+],
+[
+"C2021:1",
+"U2002:1",
+"U2100:8"
+],
+[
+"C2021:2",
+"R2021:2",
+"U2002:3",
+"U2100:9"
+],
+[
+"C2030:1",
+"R2030:2",
+"R2031:1"
+],
+[
+"C2031:1",
+"U2003:1",
+"U2100:14"
+],
+[
+"C2031:2",
+"R2031:2",
+"U2003:3",
+"U2100:13"
+],
+[
+"C2040:1",
+"R2040:2",
+"R2041:1"
+],
+[
+"C2041:1",
+"U2004:1",
+"U2101:1"
+],
+[
+"C2041:2",
+"R2041:2",
+"U2004:3",
+"U2101:2"
+],
+[
+"C2050:1",
+"R2050:2",
+"R2051:1"
+],
+[
+"C2051:1",
+"U2005:1",
+"U2101:7"
+],
+[
+"C2051:2",
+"R2051:2",
+"U2005:3",
+"U2101:6"
+],
+[
+"C2060:1",
+"R2060:2",
+"R2061:1"
+],
+[
+"C2061:1",
+"U2006:1",
+"U2101:8"
+],
+[
+"C2061:2",
+"R2061:2",
+"U2006:3",
+"U2101:9"
+],
+[
+"C2070:1",
+"R2070:2",
+"R2071:1"
+],
+[
+"C2071:1",
+"U2007:1",
+"U2101:14"
+],
+[
+"C2071:2",
+"R2071:2",
+"U2007:3",
+"U2101:13"
+],
+[
+"C2080:1",
+"R2080:2",
+"R2081:1"
+],
+[
+"C2081:1",
+"U2008:1",
+"U2102:1"
+],
+[
+"C2081:2",
+"R2081:2",
+"U2008:3",
+"U2102:2"
+],
+[
+"C2090:1",
+"R2090:2",
+"R2091:1"
+],
+[
+"C2091:1",
+"U2009:1",
+"U2102:7"
+],
+[
+"C2091:2",
+"R2091:2",
+"U2009:3",
+"U2102:6"
+],
+[
+"C2100:1",
+"R2100:2",
+"R2101:1"
+],
+[
+"C2101:1",
+"U2010:1",
+"U2102:8"
+],
+[
+"C2101:2",
+"R2101:2",
+"U2010:3",
+"U2102:9"
+],
+[
+"C2200:1",
+"R2206:2",
+"U2111:7"
+],
+[
+"C2200:2",
+"U2111:6"
+],
+[
+"C701:1",
+"C702:1",
+"C703:1",
+"C704:1",
+"C705:1",
+"C707:1",
+"C708:1",
+"C776:1",
+"J6:2",
+"J7:1",
+"J7:17",
+"R701:1",
+"R702:1",
+"R703:1",
+"R704:1",
+"R705:1",
+"R706:1",
+"R707:1",
+"R708:1",
+"R709:1",
+"R710:1",
+"R711:1",
+"R712:1",
+"R713:1",
+"R714:1",
+"R715:1",
+"R716:1",
+"R717:1",
+"R718:1",
+"R719:1",
+"R720:1",
+"R721:1",
+"R722:1",
+"R723:1",
+"R724:1",
+"R725:1",
+"R726:1",
+"R727:1",
+"R728:1",
+"R729:1",
+"R730:1",
+"R731:1",
+"R732:1",
+"R733:1",
+"R736:1",
+"R737:1",
+"R749:1",
+"R750:1",
+"R751:1",
+"U71:16",
+"U72:16",
+"U73:16",
+"U74:16",
+"U75:5",
+"U77:1"
+],
+[
+"C775:1",
+"J7:2",
+"R741:1",
+"R742:1",
+"R743:1",
+"R744:1",
+"R745:1",
+"R746:1",
+"R747:1",
+"R748:1",
+"U77:16"
+],
+[
+"C930:1",
+"R934:1",
+"U930:20",
+"Y930:1"
+],
+[
+"C931:1",
+"R934:2",
+"U930:21",
+"Y930:3"
+],
+[
+"C932:1",
+"R932:2",
+"U930:3"
+],
+[
+"C933:1",
+"R933:2",
+"U930:27",
+"U930:8",
+"U930:9"
+],
+[
+"C934:1",
+"U930:23"
+],
+[
+"C935:1",
+"U930:19"
+],
+[
+"C936:1",
+"U930:17"
+],
+[
+"C937:1",
+"U930:10"
+],
+[
+"C938:1",
+"U930:14"
+],
+[
+"C939:1",
+"R935:2",
+"R936:1",
+"U931:3"
+],
+[
+"C940:1",
+"R937:2",
+"R938:1",
+"U931:14"
+],
+[
+"C941:1",
+"U931:2"
+],
+[
+"C941:2",
+"U930:12"
+],
+[
+"C942:1",
+"U931:15"
+],
+[
+"C942:2",
+"U930:13"
+],
+[
+"C943:1",
+"D930:5",
+"J902:A4",
+"J902:A9",
+"J902:B4",
+"J902:B9",
+"R932:1",
+"U931:13"
+],
+[
+"D2000:1",
+"U2000:5"
+],
+[
+"D2000:2",
+"R2003:1"
+],
+[
+"D2001:1",
+"U2001:5"
+],
+[
+"D2001:2",
+"R2013:1"
+],
+[
+"D2002:1",
+"U2002:5"
+],
+[
+"D2002:2",
+"R2023:1"
+],
+[
+"D2003:1",
+"U2003:5"
+],
+[
+"D2003:2",
+"R2033:1"
+],
+[
+"D2004:1",
+"U2004:5"
+],
+[
+"D2004:2",
+"R2043:1"
+],
+[
+"D2005:1",
+"U2005:5"
+],
+[
+"D2005:2",
+"R2053:1"
+],
+[
+"D2006:1",
+"U2006:5"
+],
+[
+"D2006:2",
+"R2063:1"
+],
+[
+"D2007:1",
+"U2007:5"
+],
+[
+"D2007:2",
+"R2073:1"
+],
+[
+"D2008:1",
+"U2008:5"
+],
+[
+"D2008:2",
+"R2083:1"
+],
+[
+"D2009:1",
+"U2009:5"
+],
+[
+"D2009:2",
+"R2093:1"
+],
+[
+"D2010:1",
+"U2010:5"
+],
+[
+"D2010:2",
+"R2103:1"
+],
+[
+"D930:1",
+"D930:6",
+"J902:A6",
+"J902:B6",
+"R930:1",
+"R933:1"
+],
+[
+"D930:3",
+"D930:4",
+"J902:A7",
+"J902:B7",
+"R931:1"
+],
+[
+"ENC1:A",
+"R701:2",
+"U71:11"
+],
+[
+"ENC1:B",
+"R702:2",
+"U71:12"
+],
+[
+"ENC1:S1",
+"R703:2",
+"U71:13"
+],
+[
+"ENC2:A",
+"R705:2",
+"U71:3"
+],
+[
+"ENC2:B",
+"R706:2",
+"U71:4"
+],
+[
+"ENC2:S1",
+"R707:2",
+"U71:5"
+],
+[
+"ENC3:A",
+"R709:2",
+"U72:11"
+],
+[
+"ENC3:B",
+"R710:2",
+"U72:12"
+],
+[
+"ENC3:S1",
+"R711:2",
+"U72:13"
+],
+[
+"ENC4:A",
+"R713:2",
+"U72:3"
+],
+[
+"ENC4:B",
+"R714:2",
+"U72:4"
+],
+[
+"ENC4:S1",
+"R715:2",
+"U72:5"
+],
+[
+"ENC5:A",
+"R717:2",
+"U73:11"
+],
+[
+"ENC5:B",
+"R718:2",
+"U73:12"
+],
+[
+"ENC5:S1",
+"R719:2",
+"U73:13"
+],
+[
+"ENC6:A",
+"R721:2",
+"U73:3"
+],
+[
+"ENC6:B",
+"R722:2",
+"U73:4"
+],
+[
+"ENC6:S1",
+"R723:2",
+"U73:5"
+],
+[
+"ENC7:A",
+"R725:2",
+"U74:11"
+],
+[
+"ENC7:B",
+"R726:2",
+"U74:12"
+],
+[
+"ENC7:S1",
+"R727:2",
+"U74:13"
+],
+[
+"ENC8:A",
+"R729:2",
+"U74:3"
+],
+[
+"ENC8:B",
+"R730:2",
+"U74:4"
+],
+[
+"ENC8:S1",
+"R731:2",
+"U74:5"
+],
+[
+"J1200:2",
+"R2203:1",
+"U2112:1"
+],
+[
+"J1:10b",
+"R2054:2"
+],
+[
+"J1:11b",
+"R2064:2"
+],
+[
+"J1:12b",
+"R2261:2",
+"R2262:2"
+],
+[
+"J1:13b",
+"R2074:2"
+],
+[
+"J1:17a",
+"R2263:2"
+],
+[
+"J1:17b",
+"R2084:2"
+],
+[
+"J1:18a",
+"K2201:4"
+],
+[
+"J1:18b",
+"R2094:2"
+],
+[
+"J1:19a",
+"R2004:2"
+],
+[
+"J1:1a",
+"R2200:1"
+],
+[
+"J1:21a",
+"R2014:2"
+],
+[
+"J1:22a",
+"R2024:2"
+],
+[
+"J1:24b",
+"R2104:2"
+],
+[
+"J1:25a",
+"R2034:2"
+],
+[
+"J1:27b",
+"K2200:4"
+],
+[
+"J1:2a",
+"U2110:2"
+],
+[
+"J1:9b",
+"R2044:2"
+],
+[
+"J6:3",
+"J7:23"
+],
+[
+"J6:4",
+"J7:19"
+],
+[
+"J6:5",
+"J7:13"
+],
+[
+"J6:6",
+"J7:11"
+],
+[
+"J6:7",
+"J7:24",
+"R737:2"
+],
+[
+"J6:8",
+"J7:7"
+],
+[
+"J7:15",
+"R733:2",
+"U71:1",
+"U72:1",
+"U73:1",
+"U74:1"
+],
+[
+"J7:16",
+"U75:4"
+],
+[
+"J7:18",
+"R736:2",
+"U76:2"
+],
+[
+"J7:29",
+"R749:2",
+"U77:14"
+],
+[
+"J7:31",
+"R750:2",
+"U77:15"
+],
+[
+"J7:35",
+"R734:2",
+"U71:2",
+"U72:2",
+"U73:2",
+"U74:2"
+],
+[
+"J7:36",
+"U74:9"
+],
+[
+"J901:2",
+"R935:1"
+],
+[
+"J902:A5",
+"R939:1"
+],
+[
+"J902:B5",
+"R940:1"
+],
+[
+"J903:2",
+"R937:1"
+],
+[
+"K2200:1",
+"R2230:2"
+],
+[
+"K2200:3",
+"K2202:4",
+"K2203:4",
+"U2000:6",
+"U2001:6",
+"U2002:6",
+"U2003:6",
+"U2004:6",
+"U2005:6",
+"U2006:6",
+"U2007:6",
+"U2008:6",
+"U2009:6",
+"U2010:6"
+],
+[
+"K2201:1",
+"R2231:2"
+],
+[
+"K2201:2",
+"Q2211:3"
+],
+[
+"K2201:3",
+"R2251:1"
+],
+[
+"K2202:1",
+"R2232:2"
+],
+[
+"K2202:2",
+"Q2212:3"
+],
+[
+"K2202:3",
+"R2252:1"
+],
+[
+"K2203:1",
+"R2233:2"
+],
+[
+"K2203:2",
+"Q2213:3"
+],
+[
+"K2203:3",
+"R2253:1"
+],
+[
+"Q2200:3",
+"Q2201:2"
+],
+[
+"Q2201:3",
+"Q2202:1",
+"R2207:1"
+],
+[
+"Q2202:3",
+"R2002:1",
+"R2012:1",
+"R2022:1",
+"R2032:1",
+"R2042:1",
+"R2052:1",
+"R2062:1",
+"R2072:1",
+"R2082:1",
+"R2092:1",
+"R2102:1",
+"R2208:1",
+"R2230:1",
+"R2231:1",
+"R2232:1",
+"R2233:1"
+],
+[
+"R2002:2",
+"U2000:2"
+],
+[
+"R2003:2",
+"R2004:1"
+],
+[
+"R2012:2",
+"U2001:2"
+],
+[
+"R2013:2",
+"R2014:1"
+],
+[
+"R2022:2",
+"U2002:2"
+],
+[
+"R2023:2",
+"R2024:1"
+],
+[
+"R2032:2",
+"U2003:2"
+],
+[
+"R2033:2",
+"R2034:1"
+],
+[
+"R2042:2",
+"U2004:2"
+],
+[
+"R2043:2",
+"R2044:1"
+],
+[
+"R2052:2",
+"U2005:2"
+],
+[
+"R2053:2",
+"R2054:1"
+],
+[
+"R2062:2",
+"U2006:2"
+],
+[
+"R2063:2",
+"R2064:1"
+],
+[
+"R2072:2",
+"U2007:2"
+],
+[
+"R2073:2",
+"R2074:1"
+],
+[
+"R2082:2",
+"U2008:2"
+],
+[
+"R2083:2",
+"R2084:1"
+],
+[
+"R2092:2",
+"U2009:2"
+],
+[
+"R2093:2",
+"R2094:1"
+],
+[
+"R2102:2",
+"U2010:2"
+],
+[
+"R2103:2",
+"R2104:1"
+],
+[
+"R2200:2",
+"R2201:1"
+],
+[
+"R2201:2",
+"U2110:1"
+],
+[
+"R2251:2",
+"R2261:1"
+],
+[
+"R2252:2",
+"R2262:1"
+],
+[
+"R2253:2",
+"R2263:1"
+],
+[
+"R704:2",
+"SW1:1",
+"SW1:2",
+"U71:14"
+],
+[
+"R708:2",
+"SW2:1",
+"SW2:2",
+"U71:6"
+],
+[
+"R712:2",
+"SW3:1",
+"SW3:2",
+"U72:14"
+],
+[
+"R716:2",
+"SW4:1",
+"SW4:2",
+"U72:6"
+],
+[
+"R720:2",
+"SW5:1",
+"SW5:2",
+"U73:14"
+],
+[
+"R724:2",
+"SW6:1",
+"SW6:2",
+"U73:6"
+],
+[
+"R728:2",
+"SW7:1",
+"SW7:2",
+"U74:14"
+],
+[
+"R732:2",
+"SW8:1",
+"SW8:2",
+"U74:6"
+],
+[
+"R741:2",
+"SW1:6"
+],
+[
+"R742:2",
+"SW2:6"
+],
+[
+"R743:2",
+"SW3:6"
+],
+[
+"R744:2",
+"SW4:6"
+],
+[
+"R745:2",
+"SW5:6"
+],
+[
+"R746:2",
+"SW6:6"
+],
+[
+"R747:2",
+"SW7:6"
+],
+[
+"R748:2",
+"SW8:6"
+],
+[
+"R751:2",
+"U77:3"
+],
+[
+"R930:2",
+"U930:1"
+],
+[
+"R931:2",
+"U930:2"
+],
+[
+"SW1:5",
+"U77:4"
+],
+[
+"SW2:5",
+"U77:5"
+],
+[
+"SW3:5",
+"U77:6"
+],
+[
+"SW4:5",
+"U77:7"
+],
+[
+"SW5:5",
+"U77:9"
+],
+[
+"SW6:5",
+"U77:10"
+],
+[
+"SW7:5",
+"U77:11"
+],
+[
+"SW8:5",
+"U77:12"
+],
+[
+"U2102:13",
+"U2102:14"
+],
+[
+"U2111:5",
+"U2112:2"
+],
+[
+"U2112:4",
+"U2113:6"
+],
+[
+"U71:9",
+"U72:10"
+],
+[
+"U72:9",
+"U73:10"
+],
+[
+"U73:9",
+"U74:10"
+],
+[
+"U930:28",
+"U931:1",
+"U931:16"
+]
+],
+"parts": {
+"A1": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C7203002",
+"MPN": "SC0915",
+"Pins on module": "2 x 1x20 / C42431804",
+"Socket on carrier": "2 x HCTL PM254-1-20-Z-8.5 / C2897383"
+},
+"footprint": "EaselUI:Pico_THT_T23",
+"in_bom": true,
+"on_board": true,
+"value": "Raspberry Pi Pico (RP2040)"
+},
+"C1": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "22u 10V"
+},
+"C2": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u 10V"
+},
+"C2000": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2001": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2010": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2011": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2020": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2021": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2030": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2031": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2040": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2041": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2050": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2051": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2060": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2061": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2070": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2071": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2080": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2081": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2090": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2091": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2100": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "PWM 低通对地电容",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2101": {
+"datasheet": "https://www.lcsc.com/product-detail/C24659.html",
+"description": "光学伺服环路补偿",
+"dnp": false,
+"fields": {
+"LCSC": "C24659",
+"MPN": "0805CG470J500NT"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "47p"
+},
+"C2150": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "紧邻运放供电脚去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C2151": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "紧邻运放供电脚去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C2152": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "紧邻运放供电脚去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C2200": {
+"datasheet": "https://www.lcsc.com/product-detail/C116352.html",
+"description": "看门狗时间电容，X7R",
+"dnp": false,
+"fields": {
+"LCSC": "C116352",
+"MPN": "CL21B105KAFNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C2201": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "看门狗去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C2202": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "与门去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C2203": {
+"datasheet": "https://www.lcsc.com/product-detail/C49678.html",
+"description": "失效锁存器去耦",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C701": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C702": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C703": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C704": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C705": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C706": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C707": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C708": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C95841",
+"MPN": "CL21B106KOQNNNE"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10u X7R"
+},
+"C775": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C776": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C49678",
+"MPN": "CC0805KRX7R9BB104"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"C930": {
+"datasheet": "https://www.lcsc.com/product-detail/C1663.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C1663",
+"MPN": "CL10C330JB8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "33p"
+},
+"C931": {
+"datasheet": "https://www.lcsc.com/product-detail/C1663.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C1663",
+"MPN": "CL10C330JB8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "33p"
+},
+"C932": {
+"datasheet": "https://www.lcsc.com/product-detail/C29936.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C29936",
+"MPN": "CL10B105KA8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C933": {
+"datasheet": "https://www.lcsc.com/product-detail/C29936.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C29936",
+"MPN": "CL10B105KA8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C934": {
+"datasheet": "https://www.lcsc.com/product-detail/C29936.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C29936",
+"MPN": "CL10B105KA8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C935": {
+"datasheet": "https://www.lcsc.com/product-detail/C29936.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C29936",
+"MPN": "CL10B105KA8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C936": {
+"datasheet": "https://www.lcsc.com/product-detail/C29936.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C29936",
+"MPN": "CL10B105KA8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1u"
+},
+"C937": {
+"datasheet": "https://www.lcsc.com/product-detail/C7177.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C7177",
+"MPN": "TAJA106K010RNJ",
+"Manufacturer": "Kyocera AVX"
+},
+"footprint": "EaselUI:CP_EIA-3216-18_Kemet-A_USB_ClearSilk",
+"in_bom": true,
+"on_board": true,
+"value": "10u Ta"
+},
+"C938": {
+"datasheet": "https://www.lcsc.com/product-detail/C7177.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C7177",
+"MPN": "TAJA106K010RNJ",
+"Manufacturer": "Kyocera AVX"
+},
+"footprint": "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A",
+"in_bom": true,
+"on_board": true,
+"value": "10u Ta"
+},
+"C939": {
+"datasheet": "https://www.lcsc.com/product-detail/C1664.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C1664",
+"MPN": "CL10C331JB8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330p"
+},
+"C940": {
+"datasheet": "https://www.lcsc.com/product-detail/C1664.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C1664",
+"MPN": "CL10C331JB8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "EaselUI:C_0603_1608Metric_USB_ClearSilk",
+"in_bom": true,
+"on_board": true,
+"value": "330p"
+},
+"C941": {
+"datasheet": "https://www.lcsc.com/product-detail/C95841.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C95841",
+"MPN": "CL21B106KOQNNNE",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10u"
+},
+"C942": {
+"datasheet": "https://www.lcsc.com/product-detail/C95841.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C95841",
+"MPN": "CL21B106KOQNNNE",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10u"
+},
+"C943": {
+"datasheet": "https://www.lcsc.com/product-detail/C1591.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C1591",
+"MPN": "CL10B104KB8NNNC",
+"Manufacturer": "Samsung Electro-Mechanics"
+},
+"footprint": "Capacitor_SMD:C_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100n"
+},
+"D1": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {},
+"footprint": "Diode_SMD:D_SMA",
+"in_bom": true,
+"on_board": true,
+"value": "SS14"
+},
+"D2000": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2001": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2002": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2003": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2004": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2005": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2006": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2007": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2008": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2009": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D2010": {
+"datasheet": "https://assets.nexperia.com/documents/data-sheet/BAV199.pdf",
+"description": "低漏电双二极管，抑制倒灌",
+"dnp": false,
+"fields": {
+"LCSC": "C40919",
+"MPN": "BAV199,215"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "BAV199,215"
+},
+"D930": {
+"datasheet": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C7519",
+"MPN": "USBLC6-2SC6",
+"Manufacturer": "STMicroelectronics"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23-6",
+"in_bom": true,
+"on_board": true,
+"value": "USBLC6-2SC6"
+},
+"ENC1": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC2": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC3": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC4": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC5": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC6": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC7": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"ENC8": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C143790",
+"MPN": "PEC11R-4215F-S0024"
+},
+"footprint": "EaselUI:PEC11R-4215F-S0024",
+"in_bom": true,
+"on_board": true,
+"value": "PEC11R-4215F-S0024"
+},
+"J1": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {},
+"footprint": "SlewnEdge:Retro56",
+"in_bom": false,
+"on_board": true,
+"value": "208 56-finger card edge"
+},
+"J1200": {
+"datasheet": "https://www.lcsc.com/product-detail/C5360898.html",
+"description": "人工许可排针；拔帽硬件清锁",
+"dnp": false,
+"fields": {
+"LCSC": "C5360898",
+"MPN": "PZ2.54-1*2"
+},
+"footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+"in_bom": true,
+"on_board": true,
+"value": "PZ2.54-1*2"
+},
+"J2": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {},
+"footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+"in_bom": true,
+"on_board": true,
+"value": "5V BENCH"
+},
+"J6": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C19632787",
+"MPN": "HS35B01A"
+},
+"footprint": "EaselUI:HS35B01A_CN2",
+"in_bom": true,
+"on_board": true,
+"value": "HS35B01A / CN2"
+},
+"J7": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C6268300",
+"MPN": "HLE-120-02-SM-DV-A"
+},
+"footprint": "EaselUI:Radxa40_HLE_120_02_SM_DV_A",
+"in_bom": true,
+"on_board": true,
+"value": "Radxa ZERO 3W / underside mate"
+},
+"J901": {
+"datasheet": "https://item.szlcsc.com/52750679.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C50176627",
+"MPN": "PJ-316SD",
+"Manufacturer": "CAX"
+},
+"footprint": "EaselUI:CAX_PJ-316SD_C50176627",
+"in_bom": true,
+"on_board": true,
+"value": "Mono TS L"
+},
+"J902": {
+"datasheet": "https://gct.co/files/drawings/usb4105.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C3025063",
+"MPN": "USB4105-GF-A-060",
+"Manufacturer": "GCT"
+},
+"footprint": "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+"in_bom": true,
+"on_board": true,
+"value": "USB-C audio device"
+},
+"J903": {
+"datasheet": "https://item.szlcsc.com/52750679.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C50176627",
+"MPN": "PJ-316SD",
+"Manufacturer": "CAX"
+},
+"footprint": "EaselUI:CAX_PJ-316SD_C50176627",
+"in_bom": true,
+"on_board": true,
+"value": "Mono TS R"
+},
+"K2200": {
+"datasheet": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy221n2s",
+"description": "参考总开关",
+"dnp": false,
+"fields": {
+"LCSC": "C425153",
+"MPN": "AQY221N2S"
+},
+"footprint": "Write27:AQY221N2S",
+"in_bom": true,
+"on_board": true,
+"value": "AQY221N2S"
+},
+"K2201": {
+"datasheet": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy221n2s",
+"description": "琴 Pulser 到序列时钟",
+"dnp": false,
+"fields": {
+"LCSC": "C425153",
+"MPN": "AQY221N2S"
+},
+"footprint": "Write27:AQY221N2S",
+"in_bom": true,
+"on_board": true,
+"value": "AQY221N2S"
+},
+"K2202": {
+"datasheet": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy221n2s",
+"description": "本机时钟到序列输入",
+"dnp": false,
+"fields": {
+"LCSC": "C425153",
+"MPN": "AQY221N2S"
+},
+"footprint": "Write27:AQY221N2S",
+"in_bom": true,
+"on_board": true,
+"value": "AQY221N2S"
+},
+"K2203": {
+"datasheet": "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy221n2s",
+"description": "本机时钟到包络输入",
+"dnp": false,
+"fields": {
+"LCSC": "C425153",
+"MPN": "AQY221N2S"
+},
+"footprint": "Write27:AQY221N2S",
+"in_bom": true,
+"on_board": true,
+"value": "AQY221N2S"
+},
+"Q2200": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+"description": "失效锁存切断 LED 电源",
+"dnp": false,
+"fields": {
+"LCSC": "C20917",
+"MPN": "AO3400A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3400A"
+},
+"Q2201": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+"description": "ARM 低即时切断",
+"dnp": false,
+"fields": {
+"LCSC": "C20917",
+"MPN": "AO3400A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3400A"
+},
+"Q2202": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf",
+"description": "全局高端开关，硬切断所有执行光源",
+"dnp": false,
+"fields": {
+"LCSC": "C15127",
+"MPN": "AO3401A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3401A"
+},
+"Q2211": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+"description": "逐支路 PhotoMOS 驱动",
+"dnp": false,
+"fields": {
+"LCSC": "C20917",
+"MPN": "AO3400A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3400A"
+},
+"Q2212": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+"description": "逐支路 PhotoMOS 驱动",
+"dnp": false,
+"fields": {
+"LCSC": "C20917",
+"MPN": "AO3400A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3400A"
+},
+"Q2213": {
+"datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+"description": "逐支路 PhotoMOS 驱动",
+"dnp": false,
+"fields": {
+"LCSC": "C20917",
+"MPN": "AO3400A"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23",
+"in_bom": true,
+"on_board": true,
+"value": "AO3400A"
+},
+"R2000": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2001": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2002": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2003": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2004": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2010": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2011": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2012": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2013": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2014": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2020": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2021": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2022": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2023": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2024": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2030": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2031": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2032": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2033": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2034": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2040": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2041": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2042": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2043": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2044": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2050": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2051": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2052": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2053": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2054": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2060": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2061": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2062": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2063": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2064": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2070": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2071": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2072": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2073": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2074": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2080": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2081": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2082": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2083": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2084": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2090": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2091": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2092": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2093": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2094": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2100": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "PWM 低通串联电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2101": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "光反馈电流设定",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2102": {
+"datasheet": "https://www.lcsc.com/product-detail/C17630.html",
+"description": "光耦 LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17630",
+"MPN": "0805W8F3300T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330R"
+},
+"R2103": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端第一重硬限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2104": {
+"datasheet": "https://www.lcsc.com/product-detail/C25827.html",
+"description": "目的端限流与逐路开通装配位",
+"dnp": true,
+"fields": {
+"LCSC": "C25827",
+"MPN": "0805W8F6203T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "620k"
+},
+"R2200": {
+"datasheet": "https://www.lcsc.com/product-detail/C17772.html",
+"description": "琴 +15V 存在检测，首板未确认前开路",
+"dnp": true,
+"fields": {
+"LCSC": "C17772",
+"MPN": "0805W8F6801T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "6.8k"
+},
+"R2201": {
+"datasheet": "https://www.lcsc.com/product-detail/C17772.html",
+"description": "琴电源检测第二重限流",
+"dnp": false,
+"fields": {
+"LCSC": "C17772",
+"MPN": "0805W8F6801T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "6.8k"
+},
+"R2202": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "琴检测输出下拉",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2203": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "拔帽后硬许可清零",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2204": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "心跳输入默认低",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2205": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "ARM 输入默认低",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2206": {
+"datasheet": "https://www.lcsc.com/product-detail/C17629.html",
+"description": "看门狗时间电阻",
+"dnp": false,
+"fields": {
+"LCSC": "C17629",
+"MPN": "0805W8F3303T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "330k"
+},
+"R2207": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "高端开关默认关断",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2208": {
+"datasheet": "https://www.lcsc.com/product-detail/C17414.html",
+"description": "失效后 LED 总线放电",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R2230": {
+"datasheet": "https://www.lcsc.com/product-detail/C25270.html",
+"description": "PhotoMOS LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25270",
+"MPN": "0805W8F1800T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "180R"
+},
+"R2231": {
+"datasheet": "https://www.lcsc.com/product-detail/C25270.html",
+"description": "PhotoMOS LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25270",
+"MPN": "0805W8F1800T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "180R"
+},
+"R2232": {
+"datasheet": "https://www.lcsc.com/product-detail/C25270.html",
+"description": "PhotoMOS LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25270",
+"MPN": "0805W8F1800T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "180R"
+},
+"R2233": {
+"datasheet": "https://www.lcsc.com/product-detail/C25270.html",
+"description": "PhotoMOS LED 限流",
+"dnp": false,
+"fields": {
+"LCSC": "C25270",
+"MPN": "0805W8F1800T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "180R"
+},
+"R2241": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "脉冲使能默认低",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2242": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "脉冲使能默认低",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2243": {
+"datasheet": "https://www.lcsc.com/product-detail/C149504.html",
+"description": "脉冲使能默认低",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R2251": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路第一重限流",
+"dnp": false,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R2252": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路第一重限流",
+"dnp": false,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R2253": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路第一重限流",
+"dnp": false,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R2261": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路限流及逐路授权",
+"dnp": true,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R2262": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路限流及逐路授权",
+"dnp": true,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R2263": {
+"datasheet": "https://www.lcsc.com/product-detail/C217836.html",
+"description": "脉冲支路限流及逐路授权",
+"dnp": true,
+"fields": {
+"LCSC": "C217836",
+"MPN": "ARG03FTC1963"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "196k"
+},
+"R701": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R702": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R703": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R704": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R705": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R706": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R707": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R708": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R709": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R710": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R711": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R712": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R713": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R714": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R715": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R716": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R717": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R718": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R719": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R720": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R721": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R722": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R723": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R724": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R725": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R726": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R727": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R728": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R729": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R730": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R731": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R732": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R733": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R734": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R735": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R736": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R737": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17414",
+"MPN": "0805W8F1002T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "10k"
+},
+"R741": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R742": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R743": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R744": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R745": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R746": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R747": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R748": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17710",
+"MPN": "0805W8F4700T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "470R"
+},
+"R749": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17673",
+"MPN": "0805W8F4701T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "4.7k"
+},
+"R750": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C17673",
+"MPN": "0805W8F4701T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "4.7k"
+},
+"R751": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C149504",
+"MPN": "0805W8F1003T5E"
+},
+"footprint": "Resistor_SMD:R_0805_2012Metric",
+"in_bom": true,
+"on_board": true,
+"value": "100k"
+},
+"R930": {
+"datasheet": "https://www.lcsc.com/product-detail/C23345.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23345",
+"MPN": "0603WAF220JT5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "22"
+},
+"R931": {
+"datasheet": "https://www.lcsc.com/product-detail/C23345.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23345",
+"MPN": "0603WAF220JT5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "22"
+},
+"R932": {
+"datasheet": "https://www.lcsc.com/product-detail/C22939.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C22939",
+"MPN": "0603WAF220KT5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "2.2"
+},
+"R933": {
+"datasheet": "https://www.lcsc.com/product-detail/C22843.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C22843",
+"MPN": "0603WAF1501T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1.5k"
+},
+"R934": {
+"datasheet": "https://www.lcsc.com/product-detail/C22935.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C22935",
+"MPN": "0603WAF1004T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "1M"
+},
+"R935": {
+"datasheet": "https://www.lcsc.com/product-detail/C22967.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C22967",
+"MPN": "0603WAF2702T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "27k"
+},
+"R936": {
+"datasheet": "https://www.lcsc.com/product-detail/C23212.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23212",
+"MPN": "0603WAF6801T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "6.8k"
+},
+"R937": {
+"datasheet": "https://www.lcsc.com/product-detail/C22967.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C22967",
+"MPN": "0603WAF2702T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "27k"
+},
+"R938": {
+"datasheet": "https://www.lcsc.com/product-detail/C23212.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23212",
+"MPN": "0603WAF6801T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "6.8k"
+},
+"R939": {
+"datasheet": "https://www.lcsc.com/product-detail/C23186.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23186",
+"MPN": "0603WAF5101T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "5.1k"
+},
+"R940": {
+"datasheet": "https://www.lcsc.com/product-detail/C23186.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C23186",
+"MPN": "0603WAF5101T5E",
+"Manufacturer": "UNI-ROYAL"
+},
+"footprint": "Resistor_SMD:R_0603_1608Metric",
+"in_bom": true,
+"on_board": true,
+"value": "5.1k"
+},
+"SW1": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW2": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW3": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW4": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW5": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW6": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW7": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"SW8": {
+"datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251009/1B94C440C862EDCB959A5AE7BB3CCCE9.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C52092108",
+"MPN": "TS6672TP 250gf-W",
+"Manufacturer": "Shouhan"
+},
+"footprint": "EaselUI:Shouhan_TS6672TP_250gf-W",
+"in_bom": true,
+"on_board": true,
+"value": "TS6672TP 250gf-W"
+},
+"U2000": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2001": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2002": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2003": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2004": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2005": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2006": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2007": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2008": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2009": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2010": {
+"datasheet": "https://www.vishay.com/docs/83622/il300.pdf",
+"description": "线性双光电二极管光耦；闭环单向电流注入",
+"dnp": false,
+"fields": {
+"LCSC": "C6968645",
+"MPN": "IL300-DEFG-X017T"
+},
+"footprint": "Package_DIP:SMDIP-8_W9.53mm",
+"in_bom": true,
+"on_board": true,
+"value": "IL300-DEFG-X017T"
+},
+"U2100": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/tlv9064.pdf",
+"description": "低压四运放；光电二极管电流伺服",
+"dnp": false,
+"fields": {
+"LCSC": "C779410",
+"MPN": "TLV9064IPWR"
+},
+"footprint": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "TLV9064IPWR"
+},
+"U2101": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/tlv9064.pdf",
+"description": "低压四运放；光电二极管电流伺服",
+"dnp": false,
+"fields": {
+"LCSC": "C779410",
+"MPN": "TLV9064IPWR"
+},
+"footprint": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "TLV9064IPWR"
+},
+"U2102": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/tlv9064.pdf",
+"description": "低压四运放；光电二极管电流伺服",
+"dnp": false,
+"fields": {
+"LCSC": "C779410",
+"MPN": "TLV9064IPWR"
+},
+"footprint": "Package_SO:TSSOP-14_4.4x5mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "TLV9064IPWR"
+},
+"U2110": {
+"datasheet": "https://www.lcsc.com/product-detail/C119091.html",
+"description": "琴电源存在检测光耦",
+"dnp": false,
+"fields": {
+"LCSC": "C119091",
+"MPN": "LTV-357T-C"
+},
+"footprint": "Package_SO:SOP-4_3.8x4.1mm_P2.54mm",
+"in_bom": true,
+"on_board": true,
+"value": "LTV-357T-C"
+},
+"U2111": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g123.pdf",
+"description": "独立可重触发看门狗",
+"dnp": false,
+"fields": {
+"LCSC": "C123302",
+"MPN": "SN74LVC1G123DCTR"
+},
+"footprint": "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74LVC1G123DCTR"
+},
+"U2112": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf",
+"description": "琴在线、物理许可、心跳同时许可",
+"dnp": false,
+"fields": {
+"LCSC": "C7666",
+"MPN": "SN74LVC1G08DBVR"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23-5",
+"in_bom": true,
+"on_board": true,
+"value": "SN74LVC1G08DBVR"
+},
+"U2113": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf",
+"description": "故障清锁；须 ARM 新上升沿",
+"dnp": false,
+"fields": {
+"LCSC": "C70285",
+"MPN": "SN74LVC1G74DCUR"
+},
+"footprint": "Package_SO:VSSOP-8_2.3x2mm_P0.5mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74LVC1G74DCUR"
+},
+"U71": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C61060",
+"MPN": "SN74HC165DR"
+},
+"footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74HC165DR"
+},
+"U72": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C61060",
+"MPN": "SN74HC165DR"
+},
+"footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74HC165DR"
+},
+"U73": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C61060",
+"MPN": "SN74HC165DR"
+},
+"footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74HC165DR"
+},
+"U74": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C61060",
+"MPN": "SN74HC165DR"
+},
+"footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+"in_bom": true,
+"on_board": true,
+"value": "SN74HC165DR"
+},
+"U75": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C2862344",
+"MPN": "SN74LVC1G17DBVT"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23-5",
+"in_bom": true,
+"on_board": true,
+"value": "SN74LVC1G17DBVT"
+},
+"U76": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C2862344",
+"MPN": "SN74LVC1G17DBVT"
+},
+"footprint": "Package_TO_SOT_SMD:SOT-23-5",
+"in_bom": true,
+"on_board": true,
+"value": "SN74LVC1G17DBVT"
+},
+"U77": {
+"datasheet": "",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C206177",
+"MPN": "TCA6408APWR"
+},
+"footprint": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "TCA6408APWR"
+},
+"U930": {
+"datasheet": "https://www.ti.com/lit/ds/symlink/pcm2900c.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C180425",
+"MPN": "PCM2900CDBR",
+"Manufacturer": "Texas Instruments"
+},
+"footprint": "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "PCM2900CDBR"
+},
+"U931": {
+"datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/adg4612_4613.pdf",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C207399",
+"MPN": "ADG4612BRUZ-REEL7",
+"Manufacturer": "Analog Devices"
+},
+"footprint": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+"in_bom": true,
+"on_board": true,
+"value": "ADG4612BRUZ-REEL7"
+},
+"Y930": {
+"datasheet": "https://www.lcsc.com/product-detail/C9002.html",
+"description": "",
+"dnp": false,
+"fields": {
+"LCSC": "C9002",
+"MPN": "X322512MSB4SI",
+"Manufacturer": "YXC"
+},
+"footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+"in_bom": true,
+"on_board": true,
+"value": "12 MHz / CL 20 pF"
+}
+}
+}

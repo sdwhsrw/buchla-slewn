@@ -1,0 +1,73 @@
+title: Controls
+paper: A3
+file: Controls.kicad_sch
+parts:
+  C701: {at: [26, 36], pins: {1: UI_3V3, 2: GND}}
+  C702: {at: [46, 36], pins: {1: UI_3V3, 2: GND}}
+  C703: {at: [66, 36], pins: {1: UI_3V3, 2: GND}}
+  C704: {at: [86, 36], pins: {1: UI_3V3, 2: GND}}
+  C705: {at: [106, 36], pins: {1: UI_3V3, 2: GND}}
+  C706: {at: [126, 36], pins: {1: D3V3, 2: GND}}
+  C707: {at: [146, 36], pins: {1: UI_3V3, 2: GND}}
+  C708: {at: [166, 36], pins: {1: UI_3V3, 2: GND}}
+  ENC1: {at: [200, 38], pins: {A: M1_A, B: M1_B, C: GND, MP: GND, S1: M1_SW, S2: GND}}
+  ENC2: {at: [248, 38], pins: {A: M2_A, B: M2_B, C: GND, MP: GND, S1: M2_SW, S2: GND}}
+  ENC3: {at: [40, 64], pins: {A: M3_A, B: M3_B, C: GND, MP: GND, S1: M3_SW, S2: GND}}
+  ENC4: {at: [88, 64], pins: {A: M4_A, B: M4_B, C: GND, MP: GND, S1: M4_SW, S2: GND}}
+  ENC5: {at: [136, 64], pins: {A: M5_A, B: M5_B, C: GND, MP: GND, S1: M5_SW, S2: GND}}
+  ENC6: {at: [184, 64], pins: {A: M6_A, B: M6_B, C: GND, MP: GND, S1: M6_SW, S2: GND}}
+  ENC7: {at: [232, 64], pins: {A: M7_A, B: M7_B, C: GND, MP: GND, S1: M7_SW, S2: GND}}
+  ENC8: {at: [40, 90], pins: {A: M8_A, B: M8_B, C: GND, MP: GND, S1: M8_SW, S2: GND}}
+  J6: {at: [88, 90], pins: {1: GND, 2: UI_3V3, 3: LCD_CLK, 4: LCD_MOSI, 5: LCD_RST_N, 6: LCD_DC, 7: LCD_CS_N, 8: LCD_BL_EN}}
+  J7: {at: [136, 90], pins: {1: UI_3V3, 2: UI_LED_5V, 6: GND, 7: LCD_BL_EN, 9: GND, 11: LCD_DC, 13: LCD_RST_N, 14: GND, 15: SCAN_LOAD_N, 16: RADXA_UART_RX, 17: UI_3V3, 18: RADXA_UART_TX, 19: LCD_MOSI, 20: GND, 23: LCD_CLK, 24: LCD_CS_N, 25: GND, 29: LED_I2C_SCL, 30: GND, 31: LED_I2C_SDA, 34: GND, 35: SCAN_CLK, 36: SCAN_QH, 39: GND}}
+  R701: {at: [172, 88], pins: {1: UI_3V3, 2: M1_A}}
+  R702: {at: [196, 88], pins: {1: UI_3V3, 2: M1_B}}
+  R703: {at: [220, 88], pins: {1: UI_3V3, 2: M1_SW}}
+  R704: {at: [244, 88], pins: {1: UI_3V3, 2: K1_SW}}
+  R705: {at: [268, 88], pins: {1: UI_3V3, 2: M2_A}}
+  R706: {at: [28, 166], pins: {1: UI_3V3, 2: M2_B}}
+  R707: {at: [52, 166], pins: {1: UI_3V3, 2: M2_SW}}
+  R708: {at: [76, 166], pins: {1: UI_3V3, 2: K2_SW}}
+  R709: {at: [100, 166], pins: {1: UI_3V3, 2: M3_A}}
+  R710: {at: [124, 166], pins: {1: UI_3V3, 2: M3_B}}
+  R711: {at: [148, 166], pins: {1: UI_3V3, 2: M3_SW}}
+  R712: {at: [172, 166], pins: {1: UI_3V3, 2: K3_SW}}
+  R713: {at: [196, 166], pins: {1: UI_3V3, 2: M4_A}}
+  R714: {at: [220, 166], pins: {1: UI_3V3, 2: M4_B}}
+  R715: {at: [244, 166], pins: {1: UI_3V3, 2: M4_SW}}
+  R716: {at: [268, 166], pins: {1: UI_3V3, 2: K4_SW}}
+  R717: {at: [28, 184], pins: {1: UI_3V3, 2: M5_A}}
+  R718: {at: [52, 184], pins: {1: UI_3V3, 2: M5_B}}
+  R719: {at: [76, 184], pins: {1: UI_3V3, 2: M5_SW}}
+  R720: {at: [100, 184], pins: {1: UI_3V3, 2: K5_SW}}
+  R721: {at: [124, 184], pins: {1: UI_3V3, 2: M6_A}}
+  R722: {at: [148, 184], pins: {1: UI_3V3, 2: M6_B}}
+  R723: {at: [172, 184], pins: {1: UI_3V3, 2: M6_SW}}
+  R724: {at: [196, 184], pins: {1: UI_3V3, 2: K6_SW}}
+  R725: {at: [220, 184], pins: {1: UI_3V3, 2: M7_A}}
+  R726: {at: [244, 184], pins: {1: UI_3V3, 2: M7_B}}
+  R727: {at: [268, 184], pins: {1: UI_3V3, 2: M7_SW}}
+  R728: {at: [28, 200], pins: {1: UI_3V3, 2: K7_SW}}
+  R729: {at: [52, 200], pins: {1: UI_3V3, 2: M8_A}}
+  R730: {at: [76, 200], pins: {1: UI_3V3, 2: M8_B}}
+  R731: {at: [100, 200], pins: {1: UI_3V3, 2: M8_SW}}
+  R732: {at: [124, 200], pins: {1: UI_3V3, 2: K8_SW}}
+  R733: {at: [148, 200], pins: {1: UI_3V3, 2: SCAN_LOAD_N}}
+  R734: {at: [172, 200], pins: {1: GND, 2: SCAN_CLK}}
+  R735: {at: [196, 200], pins: {1: D3V3, 2: PICO_UART_TX}}
+  R736: {at: [220, 200], pins: {1: UI_3V3, 2: RADXA_UART_TX}}
+  R737: {at: [244, 200], pins: {1: UI_3V3, 2: LCD_CS_N}}
+  SW1: {at: [40, 220], pins: {1: K1_SW, 2: K1_SW, 3: GND, 4: GND, 5: KEY_LED_K1, 6: KEY_LED_A1}}
+  SW2: {at: [88, 220], pins: {1: K2_SW, 2: K2_SW, 3: GND, 4: GND, 5: KEY_LED_K2, 6: KEY_LED_A2}}
+  SW3: {at: [136, 220], pins: {1: K3_SW, 2: K3_SW, 3: GND, 4: GND, 5: KEY_LED_K3, 6: KEY_LED_A3}}
+  SW4: {at: [184, 220], pins: {1: K4_SW, 2: K4_SW, 3: GND, 4: GND, 5: KEY_LED_K4, 6: KEY_LED_A4}}
+  SW5: {at: [232, 220], pins: {1: K5_SW, 2: K5_SW, 3: GND, 4: GND, 5: KEY_LED_K5, 6: KEY_LED_A5}}
+  SW6: {at: [40, 246], pins: {1: K6_SW, 2: K6_SW, 3: GND, 4: GND, 5: KEY_LED_K6, 6: KEY_LED_A6}}
+  SW7: {at: [88, 246], pins: {1: K7_SW, 2: K7_SW, 3: GND, 4: GND, 5: KEY_LED_K7, 6: KEY_LED_A7}}
+  SW8: {at: [136, 246], pins: {1: K8_SW, 2: K8_SW, 3: GND, 4: GND, 5: KEY_LED_K8, 6: KEY_LED_A8}}
+  U71: {at: [184, 246], pins: {1: SCAN_LOAD_N, 2: SCAN_CLK, 3: M2_A, 4: M2_B, 5: M2_SW, 6: K2_SW, 8: GND, 9: SCAN_LINK1, 10: GND, 11: M1_A, 12: M1_B, 13: M1_SW, 14: K1_SW, 15: GND, 16: UI_3V3}}
+  U72: {at: [232, 246], pins: {1: SCAN_LOAD_N, 2: SCAN_CLK, 3: M4_A, 4: M4_B, 5: M4_SW, 6: K4_SW, 8: GND, 9: SCAN_LINK2, 10: SCAN_LINK1, 11: M3_A, 12: M3_B, 13: M3_SW, 14: K3_SW, 15: GND, 16: UI_3V3}}
+  U73: {at: [40, 288], pins: {1: SCAN_LOAD_N, 2: SCAN_CLK, 3: M6_A, 4: M6_B, 5: M6_SW, 6: K6_SW, 8: GND, 9: SCAN_LINK3, 10: SCAN_LINK2, 11: M5_A, 12: M5_B, 13: M5_SW, 14: K5_SW, 15: GND, 16: UI_3V3}}
+  U74: {at: [88, 288], pins: {1: SCAN_LOAD_N, 2: SCAN_CLK, 3: M8_A, 4: M8_B, 5: M8_SW, 6: K8_SW, 8: GND, 9: SCAN_QH, 10: SCAN_LINK3, 11: M7_A, 12: M7_B, 13: M7_SW, 14: K7_SW, 15: GND, 16: UI_3V3}}
+  U75: {at: [136, 288], pins: {2: PICO_UART_TX, 3: GND, 4: RADXA_UART_RX, 5: UI_3V3}}
+  U76: {at: [184, 288], pins: {2: RADXA_UART_TX, 3: GND, 4: PICO_UART_RX, 5: D3V3}}

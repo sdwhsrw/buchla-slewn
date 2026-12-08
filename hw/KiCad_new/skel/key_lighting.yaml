@@ -1,0 +1,18 @@
+title: Key lighting
+paper: A3
+file: KeyLighting.kicad_sch
+parts:
+  C775: {at: [26, 36], pins: {1: UI_LED_5V, 2: GND}}
+  C776: {at: [46, 36], pins: {1: UI_3V3, 2: GND}}
+  R741: {at: [68, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A1}}
+  R742: {at: [92, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A2}}
+  R743: {at: [116, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A3}}
+  R744: {at: [140, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A4}}
+  R745: {at: [164, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A5}}
+  R746: {at: [188, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A6}}
+  R747: {at: [212, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A7}}
+  R748: {at: [236, 36], pins: {1: UI_LED_5V, 2: KEY_LED_A8}}
+  R749: {at: [260, 36], pins: {1: UI_3V3, 2: LED_I2C_SCL}}
+  R750: {at: [284, 36], pins: {1: UI_3V3, 2: LED_I2C_SDA}}
+  R751: {at: [28, 54], pins: {1: UI_3V3, 2: LED_RESET_N}}
+  U77: {at: [64, 56], pins: {1: UI_3V3, 2: GND, 3: LED_RESET_N, 4: KEY_LED_K1, 5: KEY_LED_K2, 6: KEY_LED_K3, 7: KEY_LED_K4, 8: GND, 9: KEY_LED_K5, 10: KEY_LED_K6, 11: KEY_LED_K7, 12: KEY_LED_K8, 14: LED_I2C_SCL, 15: LED_I2C_SDA, 16: UI_LED_5V}}

@@ -1,0 +1,68 @@
+title: 双路音频采集（USB 声卡）
+paper: A3
+file: Audio.kicad_sch
+note: |-
+  两路线路输出 → J901（左）/ J903（右）→ 27k / 6.8k 衰减与 330p RF 滤波 → ADG4612 失电保护开关 → 10µF 隔直
+  → PCM2900C → J902 USB-C → Radxa 的 USB-C 2 HOST。两声道共用一颗 ADC 的采样时钟，48 kHz / 16 bit（设计与接线.txt）。
+show_names: all
+labels: [AU_VDDI, AU_VCCCI]
+parts:
+  # 线路输入
+  J901: {at: [24, 46], mirror: x, pins: {1: GND, 2: AU_LINE_L}}
+  R935: {at: [40, 45], rot: 90, pins: [AU_LINE_L, AU_L_PAD]}
+  R936: {at: [52, 52], pins: [AU_L_PAD, GND]}
+  C939: {at: [62, 52], pins: [AU_L_PAD, GND]}
+  J903: {at: [24, 86], mirror: x, pins: {1: GND, 2: AU_LINE_R}}
+  R937: {at: [40, 85], rot: 90, pins: [AU_LINE_R, AU_R_PAD]}
+  R938: {at: [52, 92], pins: [AU_R_PAD, GND]}
+  C940: {at: [62, 92], pins: [AU_R_PAD, GND]}
+  # 失电保护开关
+  U931: {at: [150, 70], pins: {1: AU_ACTIVE, 2: AU_L_GATE, 3: AU_L_PAD, 4: GND, 5: GND, 6: GND, 7: GND, 8: GND,
+         9: GND, 10: GND, 11: GND, 13: AU_USB_5V, 14: AU_R_PAD, 15: AU_R_GATE, 16: AU_ACTIVE}}
+  C943: {at: [170, 80], pins: [AU_USB_5V, GND]}
+  C941: {at: [190, 104], rot: 90, pins: [AU_L_GATE, AU_VINL]}
+  C942: {at: [190, 124], rot: 90, pins: [AU_R_GATE, AU_VINR]}
+  # ADC
+  U930: {at: [230, 104], pins: {1: AU_IC_D+, 2: AU_IC_D-, 3: AU_VBUS, 4: GND, 5: GND, 6: GND, 7: GND, 8: AU_VDDI,
+         9: AU_VDDI, 10: AU_VCCCI, 11: GND, 12: AU_VINL, 13: AU_VINR, 14: AU_VCOM, 17: AU_PLL1, 18: GND,
+         19: AU_PLL2, 20: AU_XTO, 21: AU_XTI, 22: GND, 23: AU_VCCXI, 24: GND, 26: GND, 27: AU_VDDI, 28: AU_ACTIVE}}
+  C937: {at: [200, 140], pins: [AU_VCCCI, GND]}
+  C938: {at: [212, 122], pins: [AU_VCOM, GND]}
+  C933: {at: [300, 96], pins: [AU_VDDI, GND]}
+  C934: {at: [292, 104], pins: [AU_VCCXI, GND]}
+  C935: {at: [260, 112], pins: [AU_PLL2, GND]}
+  C936: {at: [252, 116], pins: [AU_PLL1, GND]}
+  R934: {at: [266, 106], rot: 180, pins: [AU_XTO, AU_XTI]}
+  Y930: {at: [274, 106], rot: 90, pins: {1: AU_XTO, 2: GND, 3: AU_XTI, 4: GND}}
+  C930: {at: [274, 116], pins: [AU_XTO, GND]}
+  C931: {at: [284, 106], pins: [AU_XTI, GND]}
+  # USB-C 与 ESD
+  J902: {at: [36, 176], pins: {A1: GND, A4: AU_USB_5V, A5: USB_CC1, A6: AU_USB_D+, A7: AU_USB_D-, A9: AU_USB_5V,
+         A12: GND, B1: GND, B4: AU_USB_5V, B5: USB_CC2, B6: AU_USB_D+, B7: AU_USB_D-, B9: AU_USB_5V, B12: GND, SH: GND}}
+  R939: {at: [62, 154], pins: [USB_CC1, GND]}
+  R940: {at: [70, 154], pins: [USB_CC2, GND]}
+  D930: {at: [96, 180], pins: {1: AU_USB_D+, 2: GND, 3: AU_USB_D-, 4: AU_USB_D-, 5: AU_USB_5V, 6: AU_USB_D+}}
+  R930: {at: [126, 180], rot: 90, pins: [AU_USB_D+, AU_IC_D+]}
+  R931: {at: [126, 186], rot: 90, pins: [AU_USB_D-, AU_IC_D-]}
+  R933: {at: [114, 164], pins: [AU_USB_D+, AU_VDDI], rot: 180}
+  R932: {at: [146, 160], rot: 90, pins: [AU_USB_5V, AU_VBUS]}
+  C932: {at: [158, 168], pins: [AU_VBUS, GND]}
+flags:
+  - {net: AU_USB_5V, at: [146, 140]}
+frames:
+  - title: 线路输入（左 / 右）
+    from: [12, 26]
+    to: [80, 112]
+    note: 2 脚尖端，1 脚公共地，3 脚常闭开关留空；约 11.6 Vpp 正弦达到满幅（设计估算）
+  - title: 失电保护开关
+    from: [86, 26]
+    to: [176, 112]
+    note: ADC 挂起或掉电时断开，琴不会看到未上电芯片的输入〔推断〕
+  - title: USB 立体声 ADC
+    from: [182, 26]
+    to: [318, 150]
+    note: PCM2900C，12 MHz 晶振；SEL0/SEL1 与 VDDI 相连
+  - title: USB-C 与 ESD
+    from: [12, 120]
+    to: [176, 216]
+    note: CC1/CC2 各 5.1k 接地（设备端）；VBUS 由 Radxa 的 HOST 口提供

@@ -1,0 +1,36 @@
+title: Audio
+paper: A3
+file: Audio.kicad_sch
+parts:
+  C930: {at: [26, 36], pins: {1: AU_XTO, 2: GND}}
+  C931: {at: [46, 36], pins: {1: AU_XTI, 2: GND}}
+  C932: {at: [66, 36], pins: {1: AU_VBUS, 2: GND}}
+  C933: {at: [86, 36], pins: {1: AU_VDDI, 2: GND}}
+  C934: {at: [106, 36], pins: {1: AU_VCCXI, 2: GND}}
+  C935: {at: [126, 36], pins: {1: AU_PLL2, 2: GND}}
+  C936: {at: [146, 36], pins: {1: AU_PLL1, 2: GND}}
+  C937: {at: [166, 36], pins: {1: AU_VCCCI, 2: GND}}
+  C938: {at: [186, 36], pins: {1: AU_VCOM, 2: GND}}
+  C939: {at: [206, 36], pins: {1: AU_L_PAD, 2: GND}}
+  C940: {at: [226, 36], pins: {1: AU_R_PAD, 2: GND}}
+  C941: {at: [246, 36], pins: {1: AU_L_GATE, 2: AU_VINL}}
+  C942: {at: [266, 36], pins: {1: AU_R_GATE, 2: AU_VINR}}
+  C943: {at: [286, 36], pins: {1: AU_USB_5V, 2: GND}}
+  D930: {at: [34, 56], pins: {1: "AU_USB_D+", 2: GND, 3: "AU_USB_D-", 4: "AU_USB_D-", 5: AU_USB_5V, 6: "AU_USB_D+"}}
+  J901: {at: [70, 56], pins: {1: GND, 2: AU_LINE_L}}
+  J902: {at: [106, 56], pins: {A1: GND, A4: AU_USB_5V, A5: USB_CC1, A6: "AU_USB_D+", A7: "AU_USB_D-", A9: AU_USB_5V, A12: GND, B1: GND, B4: AU_USB_5V, B5: USB_CC2, B6: "AU_USB_D+", B7: "AU_USB_D-", B9: AU_USB_5V, B12: GND, SH: GND}}
+  J903: {at: [142, 56], pins: {1: GND, 2: AU_LINE_R}}
+  R930: {at: [172, 54], pins: {1: "AU_USB_D+", 2: "AU_IC_D+"}}
+  R931: {at: [196, 54], pins: {1: "AU_USB_D-", 2: "AU_IC_D-"}}
+  R932: {at: [220, 54], pins: {1: AU_USB_5V, 2: AU_VBUS}}
+  R933: {at: [244, 54], pins: {1: "AU_USB_D+", 2: AU_VDDI}}
+  R934: {at: [268, 54], pins: {1: AU_XTO, 2: AU_XTI}}
+  R935: {at: [28, 98], pins: {1: AU_LINE_L, 2: AU_L_PAD}}
+  R936: {at: [52, 98], pins: {1: AU_L_PAD, 2: GND}}
+  R937: {at: [76, 98], pins: {1: AU_LINE_R, 2: AU_R_PAD}}
+  R938: {at: [100, 98], pins: {1: AU_R_PAD, 2: GND}}
+  R939: {at: [124, 98], pins: {1: USB_CC1, 2: GND}}
+  R940: {at: [148, 98], pins: {1: USB_CC2, 2: GND}}
+  U930: {at: [178, 100], pins: {1: "AU_IC_D+", 2: "AU_IC_D-", 3: AU_VBUS, 4: GND, 5: GND, 6: GND, 7: GND, 8: AU_VDDI, 9: AU_VDDI, 10: AU_VCCCI, 11: GND, 12: AU_VINL, 13: AU_VINR, 14: AU_VCOM, 17: AU_PLL1, 18: GND, 19: AU_PLL2, 20: AU_XTO, 21: AU_XTI, 22: GND, 23: AU_VCCXI, 24: GND, 26: GND, 27: AU_VDDI, 28: AU_ACTIVE}}
+  U931: {at: [214, 100], pins: {1: AU_ACTIVE, 2: AU_L_GATE, 3: AU_L_PAD, 4: GND, 5: GND, 6: GND, 7: GND, 8: GND, 9: GND, 10: GND, 11: GND, 13: AU_USB_5V, 14: AU_R_PAD, 15: AU_R_GATE, 16: AU_ACTIVE}}
+  Y930: {at: [250, 100], pins: {1: AU_XTO, 2: GND, 3: AU_XTI, 4: GND}}

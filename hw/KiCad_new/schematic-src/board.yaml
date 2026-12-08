@@ -1,0 +1,20 @@
+# Schematic source for EaselCapture (Buchla Slewn T2.10). The .kicad_sch files are generated from
+# these files by the schematic-redraw skill: edit here, then regenerate. Do not edit the schematic.
+project: EaselCapture
+rev: T2.10
+root: root.yaml
+parts: parts.csv
+libraries:
+  EaselCapture_custom: EaselCapture_custom.kicad_sym
+  EaselCapture_lcsc: EaselCapture_lcsc.kicad_sym
+# Nets drawn as power symbols. The name is the net name (netclass rules match RAW5, D3V3, PICO_IN, UI_3V3).
+power:
+  GND: power:GND
+  RAW5: power:+5V
+  PICO_IN: power:VCC
+  D3V3: power:+3V3
+  UI_3V3: power:+3V3
+  UI_LED_5V: power:+5V
+  AU_USB_5V: power:+5V
+  WR_LED_V: power:VCC
+  WR_REFBUS: power:VCC
