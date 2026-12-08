@@ -1,0 +1,13 @@
+# MCP servers for Codex (Claude Code reads .mcp.json, agy reads .agents/mcp_config.json).
+# tools/scripts/board-init.sh writes all three from tools/mcp/ and tools.choices (make setup); an own server goes into all three by hand.
+
+[mcp_servers.kicad]
+command = "node"
+args = ["/opt/kicad-mcp/dist/index.js"]
+[mcp_servers.kicad.env]
+NODE_ENV = "production"
+LOG_LEVEL = "info"
+KICAD_AUTO_LAUNCH = "false"
+
+[mcp_servers.pcbparts]
+url = "https://pcbparts.dev/mcp"

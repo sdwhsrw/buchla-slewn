@@ -546,11 +546,11 @@
         "line_style": 0,
         "microvia_diameter": 0.25,
         "microvia_drill": 0.15,
-        "name": "Supply",
+        "name": "Reference",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.45,
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.62,
         "via_drill": 0.3,
@@ -565,11 +565,11 @@
         "line_style": 0,
         "microvia_diameter": 0.25,
         "microvia_drill": 0.15,
-        "name": "Reference",
+        "name": "Supply",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.3,
+        "track_width": 0.45,
         "tuning_profile": "",
         "via_diameter": 0.62,
         "via_drill": 0.3,
@@ -736,8 +736,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Slewn_V20_UI.kicad_sch",
-        "name": "Slewn_V20_UI",
+        "filename": "EaselCapture.kicad_sch",
+        "name": "EaselCapture",
         "uuid": "b1ca5a2e-4c7b-4c72-8763-4df07fa74c02"
       }
     ],

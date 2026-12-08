@@ -6,3 +6,18 @@ __pycache__/
 fp-info-cache
 ~*.lck
 *.blend1
+
+# kicad-ai-workspace: API keys and private agent files (you may delete entries, but keep this line or they come back)
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.claude/settings.local.json
+CLAUDE.local.md
+.codex/auth.json
+.gemini/
+.agent-state/
+.superpowers/
+logs/
+snapshots/

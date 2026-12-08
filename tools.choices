@@ -1,0 +1,8 @@
+# Skill packs (tools/packs/) and MCP servers (tools/mcp/) this board uses: on or off.
+# Change them with make setup, or edit this file and run ./tools/scripts/board-init.sh; then restart the agent.
+skills.electrical = on
+skills.humanizer = on
+skills.kicad-happy = off
+skills.kistack = on
+skills.superpowers = on
+mcp.pcbparts = on
